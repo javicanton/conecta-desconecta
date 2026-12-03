@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://javicanton.github.io/conecta-desconecta/sitemap-index.xml
