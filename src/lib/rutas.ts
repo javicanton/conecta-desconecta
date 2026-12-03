@@ -13,7 +13,7 @@ export function absoluta(ruta = ''): string {
 export function urlCatalogo(parametros: Record<string, string | readonly string[]>): string {
   const consulta = new URLSearchParams();
   for (const [clave, valor] of Object.entries(parametros)) {
-    const texto = Array.isArray(valor) ? valor.join(',') : valor;
+    const texto = typeof valor === 'string' ? valor : valor.join(',');
     if (texto) consulta.set(clave, texto);
   }
   const qs = consulta.toString();

@@ -338,7 +338,7 @@ button.boton {
 }
 
 .contadores {
-  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(6.6rem, 1fr));
 }
 
 .contador {
@@ -734,7 +734,7 @@ button.boton {
 .logo {
   display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.35rem 0.4rem;
   color: inherit;
 }
@@ -748,15 +748,18 @@ button.boton {
 }
 
 .interruptor {
-  width: 132px;
-  height: 40px;
+  width: 188px;
+  height: auto;
+  aspect-ratio: 188 / 48;
   display: block;
   overflow: visible;
   flex: none;
 }
 
 .simbolo-on {
-  fill: var(--accent);
+  fill: none;
+  stroke: var(--accent);
+  color: var(--accent);
 }
 
 .pista {
@@ -765,7 +768,7 @@ button.boton {
 
 .mando {
   fill: var(--off);
-  transform: translateX(38px);
+  transform: translateX(56px);
   transition: transform 280ms ease, fill 280ms ease;
 }
 
@@ -826,6 +829,32 @@ button.boton {
     flex-direction: column;
     padding: 0.7rem 0 0.8rem;
   }
+
+  .interruptor {
+    width: 132px;
+  }
+
+  .mando {
+    transform: translateX(39.3px);
+  }
+
+  .logo-palabra {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .interruptor {
+    width: 112px;
+  }
+
+  .mando {
+    transform: translateX(33.4px);
+  }
+
+  .logo-palabra {
+    font-size: 0.92rem;
+  }
 }
 
 @media print {
@@ -875,7 +904,13 @@ button.boton {
     color: #000;
   }
 
-  .simbolo-on,
+  .simbolo-on {
+    stroke: #000;
+    fill: none;
+    color: #000;
+  }
+
+  .simbolo-on circle,
   .mando {
     fill: #000;
   }
