@@ -1,0 +1,20 @@
+id: papa-esta-conectado
+titulo: Papá está conectado
+tipo: libro
+autoria:
+  - Philippe de Kemmeter
+anio: null
+idioma: es
+publico:
+  - infancia
+  - familias
+edad_min: 3
+temas:
+  - ejemplo-adulto
+  - relaciones-familia
+resumen: >-
+  Un pingüino que vive pegado al ordenador, contado por su hijo. Cuento con humor para
+  que las personas adultas revisen su propio uso.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

@@ -1,0 +1,20 @@
+id: asilvestrarse
+titulo: 'Asilvestrarse: volver a lo salvaje'
+tipo: libro
+autoria:
+  - Cristian Moyano
+  - Irene Cuesta
+anio: null
+idioma: es
+publico:
+  - infancia
+  - adolescencia
+edad_min: 9
+temas:
+  - juego-naturaleza
+resumen: >-
+  Libro divulgativo que propone cambiar hábitos y mirada para dejar que la naturaleza
+  vuelva a florecer a nuestro alrededor.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

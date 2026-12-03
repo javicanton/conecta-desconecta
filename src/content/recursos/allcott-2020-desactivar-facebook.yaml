@@ -1,0 +1,31 @@
+id: allcott-2020-desactivar-facebook
+titulo: The Welfare Effects of Social Media
+tipo: estudio
+autoria:
+  - Hunt Allcott
+  - Luca Braghieri
+  - Sarah Eichmeyer
+  - Matthew Gentzkow
+anio: 2020
+idioma: en
+publico:
+  - adultos
+  - profesionales
+edad_min: null
+temas:
+  - redes-sociales
+  - salud-mental
+  - economia-atencion
+resumen: >-
+  Experimento aleatorizado con personas adultas. Útil para la parte de desconexión
+  adulta.
+hallazgo: >-
+  Desactivar Facebook durante cuatro semanas mejoró ligeramente el bienestar declarado y
+  liberó una hora diaria, que se dedicó a actividades offline.
+referencia: Allcott H, et al. American Economic Review. 2020;110(3):629-676.
+doi: 10.1257/aer.20190658
+nivel_evidencia: experimental
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar DOI.

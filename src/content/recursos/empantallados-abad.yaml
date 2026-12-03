@@ -1,0 +1,16 @@
+id: empantallados-abad
+titulo: Empantallados
+tipo: libro
+autoria:
+  - María José Abad
+anio: null
+idioma: es
+publico:
+  - familias
+edad_min: null
+temas:
+  - limites-crianza
+resumen: Guía práctica para educar mejor a los hijos en el entorno digital.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

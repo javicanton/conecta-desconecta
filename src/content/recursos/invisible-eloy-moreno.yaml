@@ -1,0 +1,21 @@
+id: invisible-eloy-moreno
+titulo: Invisible
+tipo: libro
+autoria:
+  - Eloy Moreno
+anio: 2018
+idioma: es
+publico:
+  - adolescencia
+  - familias
+  - docentes
+edad_min: 12
+temas:
+  - ciberacoso-sextorsion
+  - salud-mental
+resumen: >-
+  Novela sobre un chico que sufre acoso escolar y desearía ser invisible. Muy usada en
+  los institutos. Edición en euskera: Ikusezin.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

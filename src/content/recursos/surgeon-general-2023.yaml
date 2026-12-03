@@ -1,0 +1,23 @@
+id: surgeon-general-2023
+titulo: Social Media and Youth Mental Health (Surgeon General's Advisory)
+tipo: informe
+autoria:
+  - U.S. Surgeon General
+anio: 2023
+idioma: en
+publico:
+  - familias
+  - profesionales
+edad_min: null
+temas:
+  - redes-sociales
+  - salud-mental
+resumen: Aviso oficial de la máxima autoridad de salud pública de EE. UU.
+hallazgo: >-
+  Concluye que no hay evidencia suficiente para considerar las redes sociales seguras
+  para adolescentes y pide aplicar el principio de precaución.
+nivel_evidencia: consenso-expertos
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Añadir URL.

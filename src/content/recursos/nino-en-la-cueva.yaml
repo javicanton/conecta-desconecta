@@ -1,0 +1,20 @@
+id: nino-en-la-cueva
+titulo: (Título por confirmar) El niño que vivía en una cueva
+tipo: libro
+autoria: []
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 6
+temas:
+  - uso-problematico
+resumen: >-
+  Cuento humorístico sobre cómo la tecnología puede hacernos retroceder hasta la época
+  de las cavernas.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: >-
+  En el PDF aparece con el título y autoría de 'La zampa pantallas' por error.
+  Identificar el libro real.

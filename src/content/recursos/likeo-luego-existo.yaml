@@ -1,0 +1,21 @@
+id: likeo-luego-existo
+titulo: Likeo, luego existo
+tipo: libro
+autoria:
+  - Isabel Minhós Martins
+  - Bernardo P. Carvalho
+anio: null
+idioma: es
+publico:
+  - adolescencia
+edad_min: 12
+temas:
+  - redes-sociales
+  - desinformacion
+resumen: >-
+  Libro ilustrado sobre la velocidad con la que circulan en redes los 'me gusta', los
+  rumores y las mentiras.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La guía escribe 'Isabel Meira'. Confirmar autoría.

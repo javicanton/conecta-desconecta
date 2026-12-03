@@ -1,0 +1,20 @@
+id: juan-sin-movil
+titulo: Juan sin móvil
+tipo: libro
+autoria:
+  - José Vicente Sarmiento
+anio: null
+idioma: es
+publico:
+  - infancia
+  - familias
+edad_min: 9
+temas:
+  - retrasar-movil
+  - redes-sociales
+resumen: >-
+  Juan cumple diez años y es, según él, el único del mundo sin móvil. Novela con humor
+  sobre la presión de grupo para tener teléfono.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

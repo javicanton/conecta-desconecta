@@ -1,0 +1,28 @@
+id: unicef-2021-impacto-tecnologia
+titulo: Impacto de la tecnología en la adolescencia. Relaciones, riesgos y oportunidades
+tipo: estudio
+autoria:
+  - UNICEF España
+  - Universidad de Santiago de Compostela
+  - Consejo General de la Ingeniería Informática
+anio: 2021
+idioma: es
+publico:
+  - familias
+  - docentes
+  - profesionales
+edad_min: null
+temas:
+  - uso-problematico
+  - redes-sociales
+  - ciberacoso-sextorsion
+  - pornografia
+resumen: Gran encuesta de referencia en España sobre adolescencia y tecnología.
+hallazgo: >-
+  Encuesta a unos 50.000 estudiantes de ESO en España sobre usos, riesgos (uso
+  problemático, ciberacoso, sexting, contacto con desconocidos) y bienestar.
+nivel_evidencia: transversal
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar autoría exacta, cifra de muestra y URL.

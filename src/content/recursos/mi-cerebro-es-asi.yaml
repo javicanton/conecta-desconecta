@@ -1,0 +1,19 @@
+id: mi-cerebro-es-asi
+titulo: Mi cerebro es así
+tipo: libro
+autoria:
+  - Elise Gravel
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 6
+temas:
+  - salud-mental
+  - atencion-aprendizaje
+resumen: >-
+  Explica a peques que cada cerebro funciona de manera distinta y que entenderlo ayuda a
+  conectar con los demás.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

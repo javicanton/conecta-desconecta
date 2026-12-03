@@ -1,0 +1,19 @@
+id: vulnerables-cabrillana
+titulo: Vulnerables
+tipo: libro
+autoria:
+  - Lola Cabrillana
+anio: null
+idioma: es
+publico:
+  - adolescencia
+edad_min: 13
+temas:
+  - ciberacoso-sextorsion
+  - redes-sociales
+resumen: >-
+  Tres chicas que no se conocían comparten el mismo error: confiar en alguien en
+  internet. Novela sobre sextorsión y miedo a la viralización.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

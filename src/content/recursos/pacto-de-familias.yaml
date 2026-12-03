@@ -1,0 +1,21 @@
+id: pacto-de-familias
+titulo: Pacto de Familias (Adolescencia Libre de Móviles)
+tipo: herramienta
+autoria:
+  - Adolescencia Libre de Móviles
+anio: 2023
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - retrasar-movil
+resumen: >-
+  Compromiso anónimo entre familias para no entregar un smartphone antes de los 16 años.
+  La web muestra cuántas familias lo han firmado en cada centro y curso, lo que reduce
+  la presión del 'todos lo tienen'.
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Añadir URL directa a la página de adhesión.

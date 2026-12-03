@@ -1,0 +1,19 @@
+id: profundamente-humanos
+titulo: Profundamente humanos
+tipo: libro
+autoria:
+  - María González Arechabaleta
+anio: null
+idioma: es
+publico:
+  - adultos
+edad_min: null
+temas:
+  - ia
+resumen: >-
+  Mirada humanista sobre la revolución tecnológica en una época obsesionada con la
+  velocidad y la productividad.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar emparejamiento título-autora.

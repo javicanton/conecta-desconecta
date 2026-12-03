@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+
+const recursos = await getCollection('recursos');
+for (const recurso of recursos) {
+  if (recurso.id !== recurso.data.id) {
+    throw new Error(`El id de «${recurso.data.id}» no coincide con el nombre del archivo.`);
+  }
+}
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Conecta · Desconecta</title>
+  </head>
+  <body>
+    <p>{recursos.length} recursos</p>
+  </body>
+</html>

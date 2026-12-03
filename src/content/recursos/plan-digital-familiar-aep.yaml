@@ -1,0 +1,23 @@
+id: plan-digital-familiar-aep
+titulo: Plan Digital Familiar (Asociación Española de Pediatría)
+tipo: herramienta
+autoria:
+  - Asociación Española de Pediatría
+  - AEPD
+anio: 2024
+idioma: es
+publico:
+  - familias
+  - profesionales
+edad_min: null
+temas:
+  - limites-crianza
+  - sueno
+  - retrasar-movil
+resumen: >-
+  Herramienta web de la AEP, avalada por la AEPD, para que cada familia elija pautas
+  según la edad de sus hijos. Recomendaciones actualizadas en diciembre de 2024.
+enlace: https://plandigitalfamiliar.aeped.es
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar URL exacta.

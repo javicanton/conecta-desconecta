@@ -1,0 +1,21 @@
+id: fake-donna-cooner
+titulo: Fake
+tipo: libro
+autoria:
+  - Donna Cooner
+anio: null
+idioma: es
+publico:
+  - adolescencia
+edad_min: 12
+temas:
+  - autoestima-imagen
+  - ciberacoso-sextorsion
+  - redes-sociales
+resumen: >-
+  Maisie, harta de las burlas por su físico, crea una identidad falsa en redes. Novela
+  sobre imagen corporal, acoso y apariencias.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La guía lo cita en euskera. Confirmar edición en castellano.

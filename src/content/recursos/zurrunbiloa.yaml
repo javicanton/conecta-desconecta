@@ -1,0 +1,19 @@
+id: zurrunbiloa
+titulo: Zurrunbiloa. Gazteen osasun mentala erdigunean
+tipo: audiovisual
+autoria: []
+anio: null
+idioma: eu
+publico:
+  - familias
+  - docentes
+edad_min: 12
+temas:
+  - salud-mental
+resumen: Documental en euskera que pone la salud mental juvenil en el centro.
+enlace: ''
+formato: documental
+plataforma: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Completar autoría, año y plataforma.

@@ -1,0 +1,33 @@
+{
+  "name": "conecta-desconecta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recursos para crecer (y vivir) con menos pantallas.",
+  "type": "module",
+  "author": "Javier Cantón-Correa",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist --force-language es",
+    "preview": "astro preview",
+    "check": "astro check",
+    "importar": "node scripts/importar-semilla.mjs",
+    "check:enlaces": "node scripts/check-enlaces.mjs",
+    "informe:verificar": "node scripts/informe-verificar.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/atkinson-hyperlegible": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "astro": "^5.18.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/js-yaml": "^4.0.9",
+    "@types/qrcode": "^1.5.6",
+    "js-yaml": "^5.5.0",
+    "pagefind": "^1.6.0",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.9.3"
+  }
+}

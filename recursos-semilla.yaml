@@ -1,0 +1,1756 @@
+# Conecta · Desconecta (archivo semilla de recursos)
+# Fuente principal: guía "Tecnología y salud mental / Teknologia eta osasun mentala"
+# (Altxa Burua y Biblioteca Municipal Ignacio Aldecoa), más ampliación propia.
+#
+# Convenciones
+# - id: slug único, en minúsculas y con guiones.
+# - tipo: libro | estudio | informe | guia | herramienta | audiovisual | podcast | organizacion
+# - publico: familias | docentes | infancia | adolescencia | profesionales | adultos
+# - edad_min: edad mínima recomendada (solo libros y audiovisuales para menores). null = público adulto.
+# - temas: ver lista cerrada en TEMAS al final del archivo.
+# - nivel_evidencia (solo estudio/informe): revision-sistematica | experimental | longitudinal | transversal | consenso-expertos | opinion
+# - resumen: redacción PROPIA (no copiar sinopsis editoriales).
+# - fuente: guia-altxa-burua | ampliacion
+# - verificar: true si hay que comprobar autoría, título, año, enlace o DOI antes de darlo por bueno.
+# - Los enlaces vacíos ("") se completan en la revisión (catálogo de bibliotecas, editorial o web oficial).
+
+recursos:
+
+  # ─────────────────────────────────────────────
+  # EVIDENCIA (hallazgos de la guía)
+  # ─────────────────────────────────────────────
+  - id: aap-2024-promocion-lectura
+    titulo: "Literacy Promotion: An Essential Component of Primary Care Pediatric Practice"
+    tipo: informe
+    autoria: ["Perri Klass", "Anna Miller-Fitzwater", "Pamela C. High", "AAP Council on Early Childhood"]
+    anio: 2024
+    idioma: en
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [lectura, sueno, relaciones-familia]
+    hallazgo: "La Academia Americana de Pediatría recomienda la lectura compartida desde el nacimiento y considera preferible el libro impreso porque favorece la interacción adulto-niño."
+    resumen: "Declaración oficial de la AAP (actualiza la de 2014) que presenta la lectura compartida como práctica de crianza positiva con beneficios más allá de la alfabetización."
+    referencia: "Klass P, Miller-Fitzwater A, High PC; AAP Council on Early Childhood. Pediatrics. 2024;154(6):e2024069090."
+    doi: "10.1542/peds.2024-069090"
+    nivel_evidencia: consenso-expertos
+    enlace: "https://pubmed.ncbi.nlm.nih.gov/39342414/"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: aap-2024-informe-tecnico-lectura
+    titulo: "Literacy Promotion: An Essential Component of Primary Care Pediatric Practice (Technical Report)"
+    tipo: estudio
+    autoria: ["Perri Klass", "Alan L. Mendelsohn", "John S. Hutton", "Marny Dunlap"]
+    anio: 2024
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [lectura, atencion-aprendizaje, relaciones-familia]
+    hallazgo: "Revisión de la evidencia acumulada desde 2014: la lectura compartida fortalece el vínculo, estimula el desarrollo cerebral y beneficia más a las familias con menos recursos."
+    resumen: "Informe técnico que acompaña a la declaración de la AAP y recoge la investigación que la sustenta."
+    referencia: "Klass P, Mendelsohn AL, Hutton JS, et al. Pediatrics. 2024;154(6):e2024069091."
+    doi: "10.1542/peds.2024-069091"
+    nivel_evidencia: revision-sistematica
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: narea-soto-2024
+    titulo: "Lectura compartida: impreso frente a digital (Narea y Soto, 2024)"
+    tipo: estudio
+    autoria: ["Marigen Narea", "Soto"]
+    anio: 2024
+    idioma: es
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [lectura, sueno, relaciones-familia]
+    hallazgo: "Citado en la guía como apoyo a que el impreso favorece atención, sueño y vínculo frente a la tableta."
+    resumen: "Referencia citada en la guía sin datos completos. Hay que localizar el trabajo original."
+    referencia: "Narea & Soto (2024)"
+    doi: ""
+    nivel_evidencia: null
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Cita incompleta en el PDF: localizar título, revista y DOI."
+
+  - id: capital-literario-hogar
+    titulo: "El capital literario del hogar (Garach Gómez, 2024; Gardner, 2024; Galea et al., 2025)"
+    tipo: estudio
+    autoria: ["Garach Gómez", "Gardner", "Galea et al."]
+    anio: 2025
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [lectura, relaciones-familia]
+    hallazgo: "Más libros en casa se asocia con mejor desarrollo y éxito educativo, pero lo decisivo es que se usen en lectura compartida, con mayor beneficio relativo en familias de menos recursos."
+    resumen: "Hallazgo de la guía que sintetiza tres referencias. Conviene separarlas en fichas propias cuando se localicen."
+    referencia: "Garach Gómez (2024); Gardner (2024); Galea et al. (2025)"
+    doi: ""
+    nivel_evidencia: null
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Tres citas incompletas: localizar y, si procede, dividir en tres fichas."
+
+  - id: guia-equilibrio-lectura
+    titulo: "Guía práctica: impreso y pantalla en la lectura en familia"
+    tipo: herramienta
+    autoria: ["Altxa Burua", "Biblioteca Municipal Ignacio Aldecoa"]
+    anio: 2026
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [lectura, sueno, limites-crianza]
+    resumen: "Pautas breves: libro impreso para la lectura antes de dormir, biblioteca doméstica accesible (préstamo, regalos) y dejar que el niño pase las páginas."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # LIBROS INFANTILES Y JUVENILES (guía)
+  # ─────────────────────────────────────────────
+  - id: desconectados-tirado-turu
+    titulo: "Desconectados"
+    tipo: libro
+    autoria: ["Míriam Tirado", "Joan Turu"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 3
+    temas: [relaciones-familia, ejemplo-adulto]
+    resumen: "Álbum ilustrado sobre una familia que pasa el día pegada a las pantallas y se va distanciando sin darse cuenta. Sirve para hablar de cómo volver a conectar."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía lo cita en euskera (Deskonektatuta). Confirmar título y editorial en castellano."
+
+  - id: zerua-lapurtu-dute
+    titulo: "Zerua lapurtu dute!"
+    tipo: libro
+    autoria: ["Leire Bilbao", "Irrimarra"]
+    anio: null
+    idioma: eu
+    publico: [infancia]
+    edad_min: 3
+    temas: [juego-naturaleza]
+    resumen: "Pirritx, Porrotx y Marimotots salen a buscar las estrellas que han desaparecido del cielo. Cuento en euskera que invita a mirar arriba."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: la-zampa-pantallas
+    titulo: "La zampa pantallas"
+    tipo: libro
+    autoria: ["Helen Docherty", "Thomas Docherty", "Marta Armengol (trad.)"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 3
+    temas: [juego-naturaleza, relaciones-familia]
+    resumen: "Zampa quiere hacer amigos, pero todos están mirando el móvil. Cuando las pantallas empiezan a desaparecer, el mundo se vuelve divertido."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía escribe 'Marta Armangol'. Confirmar nombre de la traductora."
+
+  - id: papa-esta-conectado
+    titulo: "Papá está conectado"
+    tipo: libro
+    autoria: ["Philippe de Kemmeter"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 3
+    temas: [ejemplo-adulto, relaciones-familia]
+    resumen: "Un pingüino que vive pegado al ordenador, contado por su hijo. Cuento con humor para que las personas adultas revisen su propio uso."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: jugamos-brenman-bonilla
+    titulo: "¿Jugamos?"
+    tipo: libro
+    autoria: ["Ilan Brenman", "Rocio Bonilla"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 3
+    temas: [juego-naturaleza, relaciones-familia]
+    resumen: "Pedro responde siempre que 'ya está jugando' con la consola, hasta que descubre todo el juego libre y compartido que se está perdiendo."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía escribe 'Ilon'. El autor es Ilan Brenman: confirmar."
+
+  - id: imagenes-buenas-malas-jr
+    titulo: "Imágenes buenas, imágenes malas Jr."
+    tipo: libro
+    autoria: ["Kristen A. Jenson"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 3
+    temas: [pornografia]
+    resumen: "Libro para familias con peques de 3 a 6 años que enseña una estrategia sencilla para reaccionar ante contenido inapropiado encontrado por accidente."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: invasion-noticias-falsas
+    titulo: "La invasión de las noticias falsas"
+    tipo: libro
+    autoria: ["Elise Gravel"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 6
+    temas: [desinformacion]
+    resumen: "Introducción divertida a los bulos para primeros lectores: por qué se difunden y cómo empezar a dudar de lo que leemos."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: nino-en-la-cueva
+    titulo: "(Título por confirmar) El niño que vivía en una cueva"
+    tipo: libro
+    autoria: []
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 6
+    temas: [uso-problematico]
+    resumen: "Cuento humorístico sobre cómo la tecnología puede hacernos retroceder hasta la época de las cavernas."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "En el PDF aparece con el título y autoría de 'La zampa pantallas' por error. Identificar el libro real."
+
+  - id: cuando-la-tecnologia-secuestro
+    titulo: "Cuando la tecnología secuestró a mi familia"
+    tipo: libro
+    autoria: ["Pilar Serrano Burgos", "Anna Font"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 6
+    temas: [relaciones-familia, ejemplo-adulto, redes-sociales]
+    resumen: "Una niña a la que no le atraen las pantallas busca la manera de recuperar a su familia, que vive conectada."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: mi-cerebro-es-asi
+    titulo: "Mi cerebro es así"
+    tipo: libro
+    autoria: ["Elise Gravel"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 6
+    temas: [salud-mental, atencion-aprendizaje]
+    resumen: "Explica a peques que cada cerebro funciona de manera distinta y que entenderlo ayuda a conectar con los demás."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: begiak-beste-nonbait
+    titulo: "Begiak beste nonbait dituen neskatxa"
+    tipo: libro
+    autoria: ["André Carrilho"]
+    anio: null
+    idioma: eu
+    publico: [infancia]
+    edad_min: 6
+    temas: [atencion-aprendizaje, juego-naturaleza]
+    resumen: "Álbum ilustrado sobre una niña que mira lejos, más allá de lo inmediato. Invita a levantar la vista."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Buscar edición en castellano."
+
+  - id: robots-ia-admoni
+    titulo: "Robots. Inteligencia artificial y robótica"
+    tipo: libro
+    autoria: ["Henny Admoni"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 6
+    temas: [ia]
+    resumen: "Libro divulgativo para peques sobre qué son los robots y la inteligencia artificial y cómo están cambiando el mundo."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: juan-sin-movil
+    titulo: "Juan sin móvil"
+    tipo: libro
+    autoria: ["José Vicente Sarmiento"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 9
+    temas: [retrasar-movil, redes-sociales]
+    resumen: "Juan cumple diez años y es, según él, el único del mundo sin móvil. Novela con humor sobre la presión de grupo para tener teléfono."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: juan-sin-movil-2
+    titulo: "Juan sin móvil (segunda parte)"
+    tipo: libro
+    autoria: ["José Vicente Sarmiento"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 9
+    temas: [retrasar-movil]
+    resumen: "Continuación de las aventuras de Juan: un reloj que no es solo un reloj, un amigo nuevo y el mundo cambiando alrededor."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar título exacto de la segunda entrega."
+
+  - id: dia-que-se-apagaron-pantallas
+    titulo: "El día que se apagaron las pantallas"
+    tipo: libro
+    autoria: ["Danny Wallace", "Gemma Correll"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 10
+    temas: [uso-problematico, relaciones-familia]
+    resumen: "Una mañana deja de funcionar todo lo que tiene pantalla en casa de Stella, y después en el planeta entero. Comedia sobre la dependencia digital."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "En el PDF el título aparece desplazado. Confirmar emparejamiento título-autoría."
+
+  - id: el-nino-y-el-telefono
+    titulo: "El niño y el teléfono"
+    tipo: libro
+    autoria: ["Mae Mendoza", "Natalia Urquía"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 8
+    temas: [retrasar-movil, uso-problematico, relaciones-familia]
+    resumen: "Un niño recibe un móvil por su cumpleaños y el aparato va ocupando el lugar de todo lo que quiere. Relato sobre la soledad y el reencuentro con el mundo real."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: un-gran-dia-de-nada
+    titulo: "Un gran día de nada"
+    tipo: libro
+    autoria: ["Beatrice Alemagna", "Bel Olid (trad.)"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 7
+    temas: [juego-naturaleza, atencion-aprendizaje]
+    resumen: "Un niño aburrido pierde su videojuego en el bosque y descubre un mundo lleno de estímulos reales. Elogio del aburrimiento y de la naturaleza."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: tiburon-de-internet
+    titulo: "El tiburón de internet"
+    tipo: libro
+    autoria: ["Alejandro Villena", "Paula Marco"]
+    anio: null
+    idioma: es
+    publico: [infancia, familias]
+    edad_min: 8
+    temas: [pornografia, ciberacoso-sextorsion]
+    resumen: "Cómic en el que Álex, buceando en el 'océano digital', se topa con peligros como el contenido sexual inapropiado. Para hablar de riesgos con peques."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía escribe 'Alejando'. Confirmar edad recomendada (+7 o +8)."
+
+  - id: asilvestrarse
+    titulo: "Asilvestrarse: volver a lo salvaje"
+    tipo: libro
+    autoria: ["Cristian Moyano", "Irene Cuesta"]
+    anio: null
+    idioma: es
+    publico: [infancia, adolescencia]
+    edad_min: 9
+    temas: [juego-naturaleza]
+    resumen: "Libro divulgativo que propone cambiar hábitos y mirada para dejar que la naturaleza vuelva a florecer a nuestro alrededor."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: go-go-goa
+    titulo: "Go, go, Goa!"
+    tipo: libro
+    autoria: ["Míriam Tirado", "Sheila de la Maza"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 9
+    temas: [salud-mental, relaciones-familia]
+    resumen: "Serie juvenil que sigue a Goa en los cambios de la preadolescencia: amistades, familia y emociones."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: oh-my-goa
+    titulo: "Oh my Goa!"
+    tipo: libro
+    autoria: ["Míriam Tirado", "Sheila de la Maza"]
+    anio: null
+    idioma: es
+    publico: [infancia]
+    edad_min: 10
+    temas: [salud-mental, relaciones-familia]
+    resumen: "Segunda entrega de Goa: tensiones en casa, notas que bajan y la importancia de tener amistades cerca."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: invisible-eloy-moreno
+    titulo: "Invisible"
+    tipo: libro
+    autoria: ["Eloy Moreno"]
+    anio: 2018
+    idioma: es
+    publico: [adolescencia, familias, docentes]
+    edad_min: 12
+    temas: [ciberacoso-sextorsion, salud-mental]
+    resumen: "Novela sobre un chico que sufre acoso escolar y desearía ser invisible. Muy usada en los institutos. Edición en euskera: Ikusezin."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: redes-eloy-moreno
+    titulo: "Redes"
+    tipo: libro
+    autoria: ["Eloy Moreno"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 12
+    temas: [redes-sociales, autoestima-imagen, salud-mental]
+    resumen: "Una adolescente se compara con las vidas perfectas de las influencers y se siente cada vez peor. Edición en euskera: Sareak."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar título en castellano y año."
+
+  - id: fake-donna-cooner
+    titulo: "Fake"
+    tipo: libro
+    autoria: ["Donna Cooner"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 12
+    temas: [autoestima-imagen, ciberacoso-sextorsion, redes-sociales]
+    resumen: "Maisie, harta de las burlas por su físico, crea una identidad falsa en redes. Novela sobre imagen corporal, acoso y apariencias."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía lo cita en euskera. Confirmar edición en castellano."
+
+  - id: sin-pantallas-siento-pienso
+    titulo: "Sin pantallas siento y pienso mejor"
+    tipo: libro
+    autoria: ["Francisco Villar Cabeza"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 12
+    temas: [uso-problematico, atencion-aprendizaje, salud-mental]
+    resumen: "Libro dirigido a adolescentes que explica cómo afectan las pantallas al cerebro y anima a desconectar."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: ia-denok-ulertzeko
+    titulo: "Adimen artifiziala denok ulertzeko moduan"
+    tipo: libro
+    autoria: ["Lorena Fernández Álvarez", "Pablo Garaizar Sagarminaga", "Denise Beltrán"]
+    anio: null
+    idioma: eu
+    publico: [adolescencia]
+    edad_min: 12
+    temas: [ia]
+    resumen: "Introducción a la inteligencia artificial para todos los públicos: qué es, qué puede hacer y qué significa ser inteligente."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Buscar edición en castellano."
+
+  - id: likeo-luego-existo
+    titulo: "Likeo, luego existo"
+    tipo: libro
+    autoria: ["Isabel Minhós Martins", "Bernardo P. Carvalho"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 12
+    temas: [redes-sociales, desinformacion]
+    resumen: "Libro ilustrado sobre la velocidad con la que circulan en redes los 'me gusta', los rumores y las mentiras."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía escribe 'Isabel Meira'. Confirmar autoría."
+
+  - id: vulnerables-cabrillana
+    titulo: "Vulnerables"
+    tipo: libro
+    autoria: ["Lola Cabrillana"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 13
+    temas: [ciberacoso-sextorsion, redes-sociales]
+    resumen: "Tres chicas que no se conocían comparten el mismo error: confiar en alguien en internet. Novela sobre sextorsión y miedo a la viralización."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: una-mentira-peligrosa
+    titulo: "Una mentira peligrosa"
+    tipo: libro
+    autoria: ["Elia Barceló"]
+    anio: null
+    idioma: es
+    publico: [adolescencia]
+    edad_min: 16
+    temas: [desinformacion, redes-sociales]
+    resumen: "Jaime empieza una vida nueva en Valencia y un escándalo del pasado lo pone en el centro de la tormenta. Novela juvenil sobre rumores y verdad."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # LIBROS PARA PERSONAS ADULTAS (guía)
+  # ─────────────────────────────────────────────
+  - id: el-arte-de-ser-humanos
+    titulo: "El arte de ser humanos"
+    tipo: libro
+    autoria: ["David Bueno Torrens"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, adultos]
+    edad_min: null
+    temas: [atencion-aprendizaje]
+    resumen: "Ensayo que une neurociencia y humanismo para defender la creatividad y el pensamiento crítico."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: cerebro-infancia-juego
+    titulo: "Cerebro, infancia y juego: cómo los juegos de mesa cambian el cerebro"
+    tipo: libro
+    autoria: ["María Couso"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [juego-naturaleza, atencion-aprendizaje]
+    resumen: "El juego (en especial los juegos de mesa) como base del aprendizaje y del desarrollo cerebral en la infancia."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: mas-libros-menos-pantallas
+    titulo: "Más libros y menos pantallas: cómo acabar con los cretinos digitales"
+    tipo: libro
+    autoria: ["Michel Desmurget"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [lectura, atencion-aprendizaje]
+    resumen: "Defensa de la lectura en papel como antídoto frente al consumo de pantallas en la infancia."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: cerebro-y-pantallas
+    titulo: "Cerebro y pantallas: cómo las pantallas impactan en el desarrollo cognitivo en la infancia y la adolescencia"
+    tipo: libro
+    autoria: ["María Couso"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [atencion-aprendizaje, sueno]
+    resumen: "Explica los efectos de una exposición temprana y mal gestionada a las pantallas sobre el desarrollo cognitivo y cómo prevenirlos."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía atribuye dos libros a María Couso. Confirmar autoría de este."
+
+  - id: tecnotopia
+    titulo: "Acompañando a las nuevas generaciones en la era de las pantallas: bienvenidos a Tecnotopía"
+    tipo: libro
+    autoria: ["Isa Duque", "Fran Jódar"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [limites-crianza, redes-sociales]
+    resumen: "Se presenta como un libro que no es antipantallas: propone criar y crecer en un mundo lleno de pantallas con acompañamiento."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: pantallas-identidad-desarrollo
+    titulo: "Pantallas, identidad y desarrollo: guía de alfabetización mediática con la infancia"
+    tipo: libro
+    autoria: ["Mar Arranz Martínez"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [limites-crianza, desinformacion]
+    resumen: "Guía para orientar el uso de la tecnología desde la infancia hasta la adolescencia con un enfoque de alfabetización mediática."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: sisifo-y-las-redes
+    titulo: "Sísifo y las redes sociales"
+    tipo: libro
+    autoria: ["Julen Linazasoro"]
+    anio: null
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: null
+    temas: [redes-sociales, salud-mental, uso-problematico]
+    resumen: "Reflexión sobre la percepción digital, la distorsión de la realidad y la adicción que pueden generar las redes."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Emparejamiento título-autor deducido por el orden del PDF."
+
+  - id: la-generacion-ansiosa
+    titulo: "La generación ansiosa"
+    tipo: libro
+    autoria: ["Jonathan Haidt"]
+    anio: 2024
+    idioma: es
+    publico: [familias, docentes, adultos]
+    edad_min: null
+    temas: [salud-mental, redes-sociales, retrasar-movil, juego-naturaleza]
+    resumen: "Defiende que el paso de una infancia basada en el juego a otra basada en el móvil explica el aumento del malestar adolescente. Es el referente del movimiento, y su tesis causal está en debate académico."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: educar-sin-pantallas
+    titulo: "Educar sin pantallas"
+    tipo: libro
+    autoria: ["Marta Prada"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [limites-crianza, economia-atencion]
+    resumen: "Guía para dar un lugar sano a las pantallas en la vida de los hijos, poniendo el foco en el tiempo y la atención."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Emparejamiento título-autora deducido por el orden del PDF."
+
+  - id: como-las-pantallas-devoran
+    titulo: "Cómo las pantallas devoran a nuestros hijos"
+    tipo: libro
+    autoria: ["Francisco Villar Cabeza"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [salud-mental, atencion-aprendizaje, relaciones-familia]
+    resumen: "Un psicólogo clínico analiza el impacto de la digitalización en el neurodesarrollo y en la vida social y afectiva de niños y adolescentes."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: crecer-en-el-asombro
+    titulo: "Crecer en el asombro: la emoción olvidada"
+    tipo: libro
+    autoria: ["Miguel Salas Díaz"]
+    anio: null
+    idioma: es
+    publico: [familias, adultos]
+    edad_min: null
+    temas: [atencion-aprendizaje, juego-naturaleza]
+    resumen: "Recupera el asombro como emoción esencial en un mundo acelerado y saturado de estímulos."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Emparejamiento título-autor deducido por el orden del PDF."
+
+  - id: el-enemigo-conoce-el-sistema
+    titulo: "El enemigo conoce el sistema"
+    tipo: libro
+    autoria: ["Marta Peirano"]
+    anio: 2019
+    idioma: es
+    publico: [adultos]
+    edad_min: null
+    temas: [economia-atencion, privacidad-datos, desinformacion]
+    resumen: "Ensayo periodístico sobre poder, infraestructura de internet, manipulación y economía de la atención."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: semillas-de-libertad
+    titulo: "Semillas de libertad. Las leyes naturales de la infancia y la adolescencia"
+    tipo: libro
+    autoria: ["Telmo Lazkano"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [salud-mental, atencion-aprendizaje]
+    resumen: "Recorre las conexiones entre silencio precoz, atención esquiva, desmotivación y angustia juvenil."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Emparejamiento título-autor y resumen deducidos del PDF."
+
+  - id: las-voces-del-silencio
+    titulo: "Las voces del silencio: la salud mental adolescente en la década del cambio"
+    tipo: libro
+    autoria: ["Telmo Lazkano", "Maitane Ormazabal"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [salud-mental]
+    resumen: "Sobre la salud mental adolescente en un periodo de cambio acelerado. Edición en euskera: Nerabeen garrasia."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: educar-en-el-asombro
+    titulo: "Educar en el asombro"
+    tipo: libro
+    autoria: ["Catherine L'Ecuyer"]
+    anio: 2012
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [atencion-aprendizaje, juego-naturaleza]
+    resumen: "Propone educar respetando los ritmos de la infancia frente a un entorno frenético e hiperexigente."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: educar-en-la-realidad
+    titulo: "Educar en la realidad"
+    tipo: libro
+    autoria: ["Catherine L'Ecuyer"]
+    anio: 2015
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [pantallas-aula, atencion-aprendizaje]
+    resumen: "Cuestiona la introducción temprana de pantallas en la educación y defiende el aprendizaje a partir de la experiencia real."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: el-cerebro-adolescente
+    titulo: "El cerebro adolescente"
+    tipo: libro
+    autoria: ["David Bueno Torrens"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [salud-mental, atencion-aprendizaje]
+    resumen: "Explica por qué el cerebro adolescente es a la vez más fuerte y más vulnerable que en otras etapas."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: el-valor-de-la-atencion
+    titulo: "El valor de la atención"
+    tipo: libro
+    autoria: ["Johann Hari"]
+    anio: 2023
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: null
+    temas: [economia-atencion, atencion-aprendizaje]
+    resumen: "Investigación periodística sobre la crisis de la atención: quién nos la roba y cómo recuperarla."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: desconecta-masip
+    titulo: "Desconecta"
+    tipo: libro
+    autoria: ["Marc Masip"]
+    anio: null
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: null
+    temas: [uso-problematico, ejemplo-adulto]
+    resumen: "Propone una 'dieta digital' a partir de casos reales de uso problemático del móvil, con un test para situarse."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: reset-educativo
+    titulo: "Reset educativo"
+    tipo: libro
+    autoria: ["Telmo Lazkano"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [pantallas-aula, privacidad-datos]
+    resumen: "Parte de una pregunta de una madre y maestra: cómo ha llegado un Chromebook de una multinacional de datos al centro de su casa. Crítica de la digitalización escolar."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Página 15 del PDF con autorías desalineadas. Confirmar autoría."
+
+  - id: criar-entre-pantallas
+    titulo: "Criar entre pantallas"
+    tipo: libro
+    autoria: ["Jordi Nomen"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [limites-crianza]
+    resumen: "Guía para acompañar a las nuevas generaciones en la era digital."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Página 15 del PDF con autorías desalineadas. Confirmar autoría."
+
+  - id: contra-la-tirania-del-like
+    titulo: "Contra la tiranía del like"
+    tipo: libro
+    autoria: ["Rosa Jové"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [redes-sociales, autoestima-imagen, salud-mental]
+    resumen: "Sobre cómo las redes, que prometen conexión, se convierten para muchos adolescentes en una trampa de comparación, ansiedad y soledad."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Página 15 del PDF con autorías desalineadas. Confirmar autoría."
+
+  - id: ninos-atrapados-pantallas
+    titulo: "Niños atrapados por las pantallas"
+    tipo: libro
+    autoria: ["María Ángeles Navarro", "Lucas Cerdán"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [sueno, atencion-aprendizaje, uso-problematico]
+    resumen: "Nace de la consulta pediátrica: niños cansados, irritables, con problemas de sueño y atención. Invita a recuperar espacios de vínculo y presencia."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Página 15 del PDF con autorías desalineadas. Confirmar autoría."
+
+  - id: fabrica-cretinos-digitales
+    titulo: "La fábrica de cretinos digitales"
+    tipo: libro
+    autoria: ["Michel Desmurget"]
+    anio: 2020
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [atencion-aprendizaje, sueno, lectura]
+    resumen: "Un neurocientífico repasa estudios sobre los efectos del consumo recreativo de pantallas en el desarrollo y el rendimiento escolar. Tono muy combativo."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: pon-limites-no-pantallas
+    titulo: "Pon límites, no pantallas"
+    tipo: libro
+    autoria: ["María Solano Altaba"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [limites-crianza]
+    resumen: "Estrategias para educar en el siglo XXI con nativos digitales sin perder el norte."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: pantallas-que-remedio
+    titulo: "Pantallas, ¿qué remedio?"
+    tipo: libro
+    autoria: ["Javier Álvarez"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [limites-crianza, relaciones-familia, desinformacion]
+    resumen: "Propone la conversación en familia como remedio para convivir con pensamiento crítico en un entorno lleno de pantallas."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía escribe 'Javier Alvares'. Confirmar autoría."
+
+  - id: generacion-zombi
+    titulo: "Generación zombi"
+    tipo: libro
+    autoria: ["Miguel Ángel Martínez-González"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [sueno, salud-mental, uso-problematico]
+    resumen: "Analiza el impacto de las pantallas en el sueño, la educación y el bienestar, y propone soluciones."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar emparejamiento título-autor."
+
+  - id: 12-soluciones-pantallas
+    titulo: "12 soluciones para superar los retos de las pantallas"
+    tipo: libro
+    autoria: ["Carmen López Suárez"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [pornografia, uso-problematico, salud-mental]
+    resumen: "Obra práctica, apoyada en evidencia, para prevenir adicciones, consumo de pornografía y problemas de salud mental."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar emparejamiento título-autora."
+
+  - id: empantallados-abad
+    titulo: "Empantallados"
+    tipo: libro
+    autoria: ["María José Abad"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [limites-crianza]
+    resumen: "Guía práctica para educar mejor a los hijos en el entorno digital."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: profundamente-humanos
+    titulo: "Profundamente humanos"
+    tipo: libro
+    autoria: ["María González Arechabaleta"]
+    anio: null
+    idioma: es
+    publico: [adultos]
+    edad_min: null
+    temas: [ia]
+    resumen: "Mirada humanista sobre la revolución tecnológica en una época obsesionada con la velocidad y la productividad."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar emparejamiento título-autora."
+
+  - id: vita-uribe-etxebarria
+    titulo: "Vita"
+    tipo: libro
+    autoria: ["Xabi Uribe-Etxebarria"]
+    anio: null
+    idioma: es
+    publico: [adultos]
+    edad_min: null
+    temas: [ia]
+    resumen: "Ensayo sobre la frontera cada vez más difusa entre lo vivo y lo artificial en la era de la IA."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: asi-se-somete-a-una-sociedad
+    titulo: "Así se somete a una sociedad"
+    tipo: libro
+    autoria: ["Mar España"]
+    anio: null
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: null
+    temas: [privacidad-datos, economia-atencion]
+    resumen: "La exdirectora de la AEPD denuncia los riesgos para la privacidad y propone herramientas para un entorno digital mejor."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: la-sociedad-del-cansancio
+    titulo: "La sociedad del cansancio"
+    tipo: libro
+    autoria: ["Byung-Chul Han"]
+    anio: 2012
+    idioma: es
+    publico: [adultos]
+    edad_min: null
+    temas: [salud-mental, economia-atencion]
+    resumen: "Ensayo filosófico sobre la autoexplotación y el agotamiento en las sociedades del rendimiento."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: retomar-el-control
+    titulo: "Retomar el control: 50 reflexiones para repensar nuestro futuro digital"
+    tipo: libro
+    autoria: ["Diego Hidalgo Demeusois", "Cinta Fosch"]
+    anio: null
+    idioma: es
+    publico: [adultos]
+    edad_min: null
+    temas: [economia-atencion, privacidad-datos]
+    resumen: "Propuestas para recuperar el control personal y colectivo sobre la transformación digital."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # AUDIOVISUAL (guía)
+  # ─────────────────────────────────────────────
+  - id: black-mirror-caida-en-picado
+    titulo: "Black Mirror: Caída en picado"
+    tipo: audiovisual
+    formato: episodio
+    autoria: ["Joe Wright (dir.)"]
+    anio: 2016
+    idioma: es
+    publico: [adolescencia, adultos]
+    edad_min: 16
+    temas: [redes-sociales, autoestima-imagen]
+    resumen: "Distopía en la que la puntuación social en una app decide todo en la vida de las personas. Muy útil para debatir en el aula."
+    plataforma: "Netflix"
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: invisible-serie
+    titulo: "Invisible (serie)"
+    tipo: audiovisual
+    formato: serie
+    autoria: ["Paco Caballero (dir.)"]
+    anio: 2024
+    idioma: es
+    publico: [adolescencia, familias]
+    edad_min: 12
+    temas: [ciberacoso-sextorsion, salud-mental]
+    resumen: "Adaptación de la novela de Eloy Moreno sobre acoso escolar."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar año y plataforma."
+
+  - id: modo-avion-garazi-sanchez
+    titulo: "Modo avión"
+    tipo: audiovisual
+    formato: documental
+    autoria: ["Garazi Sánchez"]
+    anio: null
+    idioma: es
+    publico: [adolescencia, adultos]
+    edad_min: 12
+    temas: [uso-problematico, ejemplo-adulto]
+    resumen: "Experimento personal de desconexión digital contado en primera persona."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar formato, cadena (¿EITB?) y año."
+
+  - id: los-reyes-de-la-casa
+    titulo: "Los reyes de la casa"
+    tipo: audiovisual
+    formato: serie
+    autoria: []
+    anio: null
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: 16
+    temas: [redes-sociales, privacidad-datos]
+    resumen: "Serie sobre una desaparición vinculada a la exposición de menores en redes sociales."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La guía atribuye la dirección a Sébastien Marnier. Confirmar ficha completa."
+
+  - id: klik-belaunaldia
+    titulo: "Klik belaunaldia"
+    tipo: audiovisual
+    formato: documental
+    autoria: []
+    anio: null
+    idioma: eu
+    publico: [familias, docentes]
+    edad_min: 12
+    temas: [redes-sociales, uso-problematico]
+    resumen: "Documental en euskera sobre la generación que crece pegada a la pantalla."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar autoría, año y plataforma (¿EITB?)."
+
+  - id: zurrunbiloa
+    titulo: "Zurrunbiloa. Gazteen osasun mentala erdigunean"
+    tipo: audiovisual
+    formato: documental
+    autoria: []
+    anio: null
+    idioma: eu
+    publico: [familias, docentes]
+    edad_min: 12
+    temas: [salud-mental]
+    resumen: "Documental en euskera que pone la salud mental juvenil en el centro."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar autoría, año y plataforma."
+
+  - id: porno-belaunaldia
+    titulo: "Porno belaunaldia"
+    tipo: audiovisual
+    formato: documental
+    autoria: []
+    anio: null
+    idioma: eu
+    publico: [familias, docentes]
+    edad_min: 16
+    temas: [pornografia]
+    resumen: "Documental en euskera sobre el acceso temprano de adolescentes a la pornografía."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar autoría, año y plataforma."
+
+  - id: pubertat
+    titulo: "Pubertat"
+    tipo: audiovisual
+    formato: serie
+    autoria: ["Leticia Dolera"]
+    anio: 2025
+    idioma: es
+    publico: [adultos, familias]
+    edad_min: 16
+    temas: [pornografia, redes-sociales]
+    resumen: "Serie que aborda una agresión sexual entre adolescentes a partir de una denuncia en redes."
+    plataforma: ""
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Confirmar año y plataforma."
+
+  - id: adolescencia-serie
+    titulo: "Adolescencia"
+    tipo: audiovisual
+    formato: serie
+    autoria: ["Jack Thorne", "Stephen Graham", "Philip Barantini (dir.)"]
+    anio: 2025
+    idioma: es
+    publico: [adultos, familias, docentes]
+    edad_min: 16
+    temas: [redes-sociales, salud-mental, ciberacoso-sextorsion]
+    resumen: "Un chico de 13 años es detenido por el asesinato de una compañera. Muestra la influencia de la 'manosfera' y la distancia entre adultos y adolescentes."
+    plataforma: "Netflix"
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # PODCASTS (guía)
+  # ─────────────────────────────────────────────
+  - id: podcast-efecto-pantalla
+    titulo: "Efecto pantalla"
+    tipo: podcast
+    autoria: []
+    anio: null
+    idioma: bilingue
+    publico: [familias]
+    edad_min: null
+    temas: [salud-mental, pantallas-aula, uso-problematico]
+    resumen: "Podcast para familias preocupadas por los efectos de móviles, tabletas y chromebooks en la salud física y mental."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar enlace y autoría."
+
+  - id: podcast-nerabeen-garrasia
+    titulo: "Nerabeen garrasia"
+    tipo: podcast
+    autoria: ["Telmo Lazkano", "Maitane Ormazabal"]
+    anio: null
+    idioma: bilingue
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [salud-mental]
+    resumen: "Podcast para canalizar los problemas de salud mental de adolescentes en etapas de cambio y vulnerabilidad."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar enlace y confirmar autoría."
+
+  - id: podcast-preventic
+    titulo: "PrevenTIC"
+    tipo: podcast
+    autoria: []
+    anio: null
+    idioma: bilingue
+    publico: [familias]
+    edad_min: null
+    temas: [redes-sociales, uso-problematico]
+    resumen: "Podcast que alerta de los riesgos que pueden esconder las TIC y las redes sociales."
+    enlace: ""
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "Completar enlace y autoría."
+
+  # ─────────────────────────────────────────────
+  # ORGANIZACIONES Y SERVICIOS (guía)
+  # ─────────────────────────────────────────────
+  - id: altxa-burua
+    titulo: "Altxa Burua"
+    tipo: organizacion
+    ambito: "País Vasco"
+    autoria: []
+    anio: null
+    idioma: bilingue
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil, limites-crianza]
+    resumen: "Movimiento de familias, centros educativos y especialistas que promueve un uso saludable de los dispositivos y retrasar el acceso a internet. Autor de la guía de la que parte este repositorio."
+    enlace: "https://altxaburua.eus"
+    contacto: "altxaburua@altxaburua.eus"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: zeuk-esan
+    titulo: "Zeuk esan (Servicio de ayuda a la infancia y la adolescencia)"
+    tipo: organizacion
+    ambito: "País Vasco"
+    autoria: ["Gobierno Vasco"]
+    anio: null
+    idioma: bilingue
+    publico: [infancia, adolescencia, familias]
+    edad_min: null
+    temas: [salud-mental, ciberacoso-sextorsion]
+    resumen: "Servicio público de ayuda del Gobierno Vasco para niños, niñas y adolescentes."
+    enlace: "https://www.euskadi.eus/gobierno-vasco/telefono-ayuda-infancia-adolescencia/inicio/"
+    fuente: guia-altxa-burua
+    verificar: true
+    nota_verificacion: "La URL del PDF está mal formada. Comprobar enlace y teléfono."
+
+  - id: macsonrisas
+    titulo: "Macsonrisas"
+    tipo: organizacion
+    ambito: "País Vasco"
+    autoria: []
+    anio: null
+    idioma: bilingue
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [redes-sociales, privacidad-datos]
+    resumen: "Asociación que trabaja para proteger a los menores en el mundo digital y hacer de internet un lugar más seguro."
+    enlace: "https://www.macsonrisas.es"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: orain-prebentzioa
+    titulo: "Orain Prebentzioa"
+    tipo: organizacion
+    ambito: "País Vasco"
+    autoria: []
+    anio: null
+    idioma: bilingue
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [uso-problematico]
+    resumen: "Entidad especializada en prevención y tratamiento de adicciones comportamentales (tecnología, juego) y de sustancias."
+    enlace: "https://www.orainprebentzioa.com"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: adolescencia-libre-de-moviles
+    titulo: "Adolescencia Libre de Móviles (ALM)"
+    tipo: organizacion
+    ambito: "Estatal"
+    autoria: []
+    anio: 2023
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil, pantallas-aula]
+    resumen: "Movimiento de familias nacido en Barcelona en 2023 que propone retrasar el smartphone hasta al menos los 16 años y promueve el Pacto de Familias."
+    enlace: "https://www.adolescencialibredemoviles.es"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  - id: is4k-incibe
+    titulo: "Internet Segura for Kids (is4k) · INCIBE"
+    tipo: organizacion
+    ambito: "Estatal"
+    autoria: ["INCIBE"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes, adolescencia]
+    edad_min: null
+    temas: [ciberacoso-sextorsion, privacidad-datos, limites-crianza]
+    resumen: "Centro de seguridad en internet para menores del INCIBE, con guías, materiales y la línea de ayuda 017."
+    enlace: "https://www.incibe.es/menores"
+    fuente: guia-altxa-burua
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # AMPLIACIÓN: recursos estatales y herramientas
+  # ─────────────────────────────────────────────
+  - id: pacto-de-familias
+    titulo: "Pacto de Familias (Adolescencia Libre de Móviles)"
+    tipo: herramienta
+    autoria: ["Adolescencia Libre de Móviles"]
+    anio: 2023
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil]
+    resumen: "Compromiso anónimo entre familias para no entregar un smartphone antes de los 16 años. La web muestra cuántas familias lo han firmado en cada centro y curso, lo que reduce la presión del 'todos lo tienen'."
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Añadir URL directa a la página de adhesión."
+
+  - id: plan-digital-familiar-aep
+    titulo: "Plan Digital Familiar (Asociación Española de Pediatría)"
+    tipo: herramienta
+    autoria: ["Asociación Española de Pediatría", "AEPD"]
+    anio: 2024
+    idioma: es
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [limites-crianza, sueno, retrasar-movil]
+    resumen: "Herramienta web de la AEP, avalada por la AEPD, para que cada familia elija pautas según la edad de sus hijos. Recomendaciones actualizadas en diciembre de 2024."
+    enlace: "https://plandigitalfamiliar.aeped.es"
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar URL exacta."
+
+  - id: pactos-familiares-incibe
+    titulo: "Pactos familiares para el buen uso de dispositivos (INCIBE)"
+    tipo: herramienta
+    autoria: ["INCIBE"]
+    anio: null
+    idioma: es
+    publico: [familias]
+    edad_min: null
+    temas: [limites-crianza]
+    resumen: "Plantillas descargables de acuerdos familiares para móvil, tableta, videoconsola y redes sociales, incluidas las consecuencias de incumplirlos."
+    enlace: "https://www.incibe.es/menores/familias/pactos-familiares-para-el-buen-uso-de-dispositivos"
+    fuente: ampliacion
+    verificar: false
+
+  - id: linea-017
+    titulo: "017 · Tu Ayuda en Ciberseguridad"
+    tipo: organizacion
+    ambito: "Estatal"
+    autoria: ["INCIBE"]
+    anio: null
+    idioma: es
+    publico: [familias, adolescencia, docentes]
+    edad_min: null
+    temas: [ciberacoso-sextorsion, privacidad-datos]
+    resumen: "Línea gratuita y confidencial de INCIBE para dudas e incidentes de ciberseguridad, también para menores y familias."
+    enlace: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad"
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar URL."
+
+  - id: control-z
+    titulo: "Plataforma Control Z"
+    tipo: organizacion
+    ambito: "Estatal"
+    autoria: []
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil, privacidad-datos]
+    resumen: "Plataforma presidida por Mar España que impulsa campañas municipales contra el impacto de las pantallas en menores, con convenio con la FEMP."
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Añadir URL oficial."
+
+  - id: informe-comite-expertos-2024
+    titulo: "Informe del comité de personas expertas para el desarrollo de un entorno digital seguro para la juventud y la infancia"
+    tipo: informe
+    autoria: ["Ministerio de Juventud e Infancia"]
+    anio: 2024
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [retrasar-movil, pantallas-aula, limites-crianza]
+    hallazgo: "50 personas expertas proponen 107 medidas. Recomiendan no exponer a dispositivos digitales antes de los 6 años y priorizar teléfonos sin internet entre los 12 y los 16."
+    resumen: "Hoja de ruta encargada por el Gobierno con medidas a corto, medio y largo plazo y recomendaciones por edades para familias."
+    nivel_evidencia: consenso-expertos
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Añadir URL oficial del ministerio."
+
+  - id: aep-recomendaciones-2024
+    titulo: "Actualización de recomendaciones sobre pantallas en infancia y adolescencia (AEP, 2024)"
+    tipo: informe
+    autoria: ["Asociación Española de Pediatría"]
+    anio: 2024
+    idioma: es
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [sueno, salud-mental, limites-crianza]
+    hallazgo: "La AEP endurece sus pautas: el uso excesivo perjudica el sueño, la alimentación, el riesgo cardiovascular y el desarrollo cerebral."
+    resumen: "Revisión de las recomendaciones del Plan Digital Familiar a partir de nueva evidencia."
+    nivel_evidencia: consenso-expertos
+    enlace: "https://aeped.es/sites/default/files/20241205_ndp_aep_actualizacion_plan_digital_familiar_def.pdf"
+    fuente: ampliacion
+    verificar: false
+
+  - id: aep-pantallas-ensenanza-2024
+    titulo: "Recomendaciones sobre el uso de pantallas en la enseñanza (AEP, 2024)"
+    tipo: informe
+    autoria: ["Asociación Española de Pediatría"]
+    anio: 2024
+    idioma: es
+    publico: [docentes, familias]
+    edad_min: null
+    temas: [pantallas-aula]
+    hallazgo: "Los pediatras piden reevaluar el uso de medios digitales en las aulas desde el punto de vista de la salud."
+    resumen: "Documento del grupo de Salud Digital de la AEP sobre la digitalización escolar."
+    nivel_evidencia: consenso-expertos
+    enlace: "https://www.aeped.es/sites/default/files/20240306_ndp_aep_digitalizacion_de_la_ensenanza.pdf"
+    fuente: ampliacion
+    verificar: false
+
+  - id: unicef-2021-impacto-tecnologia
+    titulo: "Impacto de la tecnología en la adolescencia. Relaciones, riesgos y oportunidades"
+    tipo: estudio
+    autoria: ["UNICEF España", "Universidad de Santiago de Compostela", "Consejo General de la Ingeniería Informática"]
+    anio: 2021
+    idioma: es
+    publico: [familias, docentes, profesionales]
+    edad_min: null
+    temas: [uso-problematico, redes-sociales, ciberacoso-sextorsion, pornografia]
+    hallazgo: "Encuesta a unos 50.000 estudiantes de ESO en España sobre usos, riesgos (uso problemático, ciberacoso, sexting, contacto con desconocidos) y bienestar."
+    resumen: "Gran encuesta de referencia en España sobre adolescencia y tecnología."
+    nivel_evidencia: transversal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar autoría exacta, cifra de muestra y URL."
+
+  - id: aepd-estrategia-menores
+    titulo: "Estrategia de la AEPD para la protección de menores en internet"
+    tipo: guia
+    autoria: ["Agencia Española de Protección de Datos"]
+    anio: null
+    idioma: es
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [privacidad-datos, retrasar-movil]
+    resumen: "Líneas de acción de la AEPD para proteger a los menores, con materiales y campañas para familias."
+    enlace: "https://www.aepd.es/guias/estrategia-menores-aepd-lineas-accion.pdf"
+    fuente: ampliacion
+    verificar: false
+
+  # ─────────────────────────────────────────────
+  # AMPLIACIÓN: estudios clave (incluye voces críticas)
+  # ─────────────────────────────────────────────
+  - id: madigan-2019-desarrollo
+    titulo: "Association Between Screen Time and Children's Performance on a Developmental Screening Test"
+    tipo: estudio
+    autoria: ["Sheri Madigan", "Dillon Browne", "Nicole Racine", "Camille Mori", "Suzanne Tough"]
+    anio: 2019
+    idioma: en
+    publico: [profesionales, familias]
+    edad_min: null
+    temas: [atencion-aprendizaje]
+    hallazgo: "Más tiempo de pantalla a los 2 y 3 años predice peores resultados en pruebas de desarrollo un año después, y no al revés."
+    resumen: "Estudio longitudinal con unas 2.400 familias canadienses."
+    referencia: "Madigan S, et al. JAMA Pediatrics. 2019;173(3):244-250."
+    doi: "10.1001/jamapediatrics.2018.5056"
+    nivel_evidencia: longitudinal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: hutton-2020-sustancia-blanca
+    titulo: "Associations Between Screen-Based Media Use and Brain White Matter Integrity in Preschool-Aged Children"
+    tipo: estudio
+    autoria: ["John S. Hutton", "Jonathan Dudley", "Tzipi Horowitz-Kraus", "Tom DeWitt", "Scott K. Holland"]
+    anio: 2020
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [atencion-aprendizaje, lectura]
+    hallazgo: "En preescolares, un uso de pantallas por encima de las pautas de la AAP se asocia con menor integridad de la sustancia blanca en áreas de lenguaje y alfabetización."
+    resumen: "Estudio de neuroimagen con muestra pequeña (47 niños). Es correlacional y no permite hablar de causalidad."
+    referencia: "Hutton JS, et al. JAMA Pediatrics. 2020;174(1):e193869."
+    doi: "10.1001/jamapediatrics.2019.3869"
+    nivel_evidencia: transversal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: hale-guan-2015-sueno
+    titulo: "Screen time and sleep among school-aged children and adolescents: a systematic literature review"
+    tipo: estudio
+    autoria: ["Lauren Hale", "Stanford Guan"]
+    anio: 2015
+    idioma: en
+    publico: [profesionales, familias]
+    edad_min: null
+    temas: [sueno]
+    hallazgo: "En el 90% de los estudios revisados, el uso de pantallas se asocia con dormir menos o más tarde."
+    resumen: "Revisión sistemática de referencia sobre pantallas y sueño."
+    referencia: "Hale L, Guan S. Sleep Medicine Reviews. 2015;21:50-58."
+    doi: "10.1016/j.smrv.2014.07.007"
+    nivel_evidencia: revision-sistematica
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI y porcentaje."
+
+  - id: ward-2017-brain-drain
+    titulo: "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity"
+    tipo: estudio
+    autoria: ["Adrian F. Ward", "Kristen Duke", "Ayelet Gneezy", "Maarten W. Bos"]
+    anio: 2017
+    idioma: en
+    publico: [docentes, adultos]
+    edad_min: null
+    temas: [atencion-aprendizaje, pantallas-aula]
+    hallazgo: "Tener el móvil a la vista, aunque esté apagado, reduce la capacidad cognitiva disponible en tareas de memoria y razonamiento."
+    resumen: "Experimentos con personas adultas. Los intentos de réplica posteriores han dado resultados mixtos."
+    referencia: "Ward AF, et al. Journal of the Association for Consumer Research. 2017;2(2):140-154."
+    doi: "10.1086/691462"
+    nivel_evidencia: experimental
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: riehm-2019-redes-salud-mental
+    titulo: "Associations Between Time Spent Using Social Media and Internalizing and Externalizing Problems Among US Youth"
+    tipo: estudio
+    autoria: ["Kira E. Riehm", "Kenneth A. Feder", "Kayla N. Tormohlen", "et al."]
+    anio: 2019
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [redes-sociales, salud-mental]
+    hallazgo: "Más de 3 horas diarias en redes sociales se asocian con un mayor riesgo de problemas de salud mental en adolescentes un año después."
+    resumen: "Estudio longitudinal con más de 6.500 adolescentes de EE. UU."
+    referencia: "Riehm KE, et al. JAMA Psychiatry. 2019;76(12):1266-1273."
+    doi: "10.1001/jamapsychiatry.2019.2325"
+    nivel_evidencia: longitudinal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: braghieri-2022-facebook-universidades
+    titulo: "Social Media and Mental Health"
+    tipo: estudio
+    autoria: ["Luca Braghieri", "Ro'ee Levy", "Alexey Makarin"]
+    anio: 2022
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [redes-sociales, salud-mental]
+    hallazgo: "La llegada escalonada de Facebook a las universidades de EE. UU. se asocia con un empeoramiento de la salud mental del alumnado, especialmente depresión."
+    resumen: "Estudio cuasiexperimental: uno de los argumentos causales más citados."
+    referencia: "Braghieri L, Levy R, Makarin A. American Economic Review. 2022;112(11):3660-3693."
+    doi: "10.1257/aer.20211218"
+    nivel_evidencia: experimental
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI y nivel (cuasiexperimental)."
+
+  - id: allcott-2020-desactivar-facebook
+    titulo: "The Welfare Effects of Social Media"
+    tipo: estudio
+    autoria: ["Hunt Allcott", "Luca Braghieri", "Sarah Eichmeyer", "Matthew Gentzkow"]
+    anio: 2020
+    idioma: en
+    publico: [adultos, profesionales]
+    edad_min: null
+    temas: [redes-sociales, salud-mental, economia-atencion]
+    hallazgo: "Desactivar Facebook durante cuatro semanas mejoró ligeramente el bienestar declarado y liberó una hora diaria, que se dedicó a actividades offline."
+    resumen: "Experimento aleatorizado con personas adultas. Útil para la parte de desconexión adulta."
+    referencia: "Allcott H, et al. American Economic Review. 2020;110(3):629-676."
+    doi: "10.1257/aer.20190658"
+    nivel_evidencia: experimental
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: twenge-2018-depresion
+    titulo: "Increases in Depressive Symptoms, Suicide-Related Outcomes, and Suicide Rates Among U.S. Adolescents After 2010 and Links to Increased New Media Screen Time"
+    tipo: estudio
+    autoria: ["Jean M. Twenge", "Thomas E. Joiner", "Megan L. Rogers", "Gabrielle N. Martin"]
+    anio: 2018
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [salud-mental, redes-sociales]
+    hallazgo: "El aumento de síntomas depresivos en adolescentes de EE. UU. desde 2010 coincide con el aumento del tiempo de pantalla."
+    resumen: "Estudio de tendencias muy influyente en el debate. Es correlacional y ha recibido críticas metodológicas."
+    referencia: "Twenge JM, et al. Clinical Psychological Science. 2018;6(1):3-17."
+    doi: "10.1177/2167702617723376"
+    nivel_evidencia: transversal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: orben-przybylski-2019
+    titulo: "The association between adolescent well-being and digital technology use"
+    tipo: estudio
+    autoria: ["Amy Orben", "Andrew K. Przybylski"]
+    anio: 2019
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [salud-mental, debate]
+    hallazgo: "Con grandes bases de datos, la asociación media entre uso de tecnología y bienestar adolescente es negativa pero muy pequeña."
+    resumen: "Voz crítica clave en el debate científico. Se incluye para presentar la evidencia con honestidad."
+    referencia: "Orben A, Przybylski AK. Nature Human Behaviour. 2019;3:173-182."
+    doi: "10.1038/s41562-018-0506-1"
+    nivel_evidencia: transversal
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: odgers-jensen-2020
+    titulo: "Annual Research Review: Adolescent mental health in the digital age: facts, fears, and future directions"
+    tipo: estudio
+    autoria: ["Candice L. Odgers", "Michaeline R. Jensen"]
+    anio: 2020
+    idioma: en
+    publico: [profesionales]
+    edad_min: null
+    temas: [salud-mental, debate]
+    hallazgo: "La evidencia disponible muestra asociaciones pequeñas e inconsistentes. Proponen centrarse en los adolescentes más vulnerables y mejorar los diseños de investigación."
+    resumen: "Revisión crítica muy citada, útil para matizar los mensajes alarmistas."
+    referencia: "Odgers CL, Jensen MR. Journal of Child Psychology and Psychiatry. 2020;61(3):336-348."
+    doi: "10.1111/jcpp.13190"
+    nivel_evidencia: revision-sistematica
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Comprobar DOI."
+
+  - id: unesco-gem-2023
+    titulo: "Informe GEM 2023: La tecnología en la educación. ¿Una herramienta en los términos de quién?"
+    tipo: informe
+    autoria: ["UNESCO"]
+    anio: 2023
+    idioma: es
+    publico: [docentes, profesionales]
+    edad_min: null
+    temas: [pantallas-aula]
+    hallazgo: "Hay poca evidencia sólida del valor añadido de la tecnología digital en educación, y su uso excesivo o inadecuado puede perjudicar el aprendizaje. Recomienda restringir el móvil en el aula cuando no contribuya a aprender."
+    resumen: "Informe mundial de seguimiento de la educación dedicado a la tecnología."
+    nivel_evidencia: revision-sistematica
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Añadir URL y confirmar título oficial en español."
+
+  - id: surgeon-general-2023
+    titulo: "Social Media and Youth Mental Health (Surgeon General's Advisory)"
+    tipo: informe
+    autoria: ["U.S. Surgeon General"]
+    anio: 2023
+    idioma: en
+    publico: [familias, profesionales]
+    edad_min: null
+    temas: [redes-sociales, salud-mental]
+    hallazgo: "Concluye que no hay evidencia suficiente para considerar las redes sociales seguras para adolescentes y pide aplicar el principio de precaución."
+    resumen: "Aviso oficial de la máxima autoridad de salud pública de EE. UU."
+    nivel_evidencia: consenso-expertos
+    enlace: ""
+    fuente: ampliacion
+    verificar: true
+    nota_verificacion: "Añadir URL."
+
+  - id: anxious-generation-resources
+    titulo: "Resource Library (The Anxious Generation)"
+    tipo: guia
+    autoria: ["The Anxious Generation Movement"]
+    anio: null
+    idioma: en
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil, juego-naturaleza]
+    resumen: "Biblioteca de recursos filtrable del movimiento de Haidt: libros, guías para familias y materiales para el aula."
+    enlace: "https://anxiousgeneration.com/resources"
+    fuente: ampliacion
+    verificar: false
+
+  - id: smartphone-free-childhood
+    titulo: "Smartphone Free Childhood"
+    tipo: organizacion
+    ambito: "Reino Unido / internacional"
+    autoria: []
+    anio: 2024
+    idioma: en
+    publico: [familias, docentes]
+    edad_min: null
+    temas: [retrasar-movil, pantallas-aula]
+    resumen: "Movimiento británico de familias para retrasar el smartphone, con guías, resúmenes de evidencia y materiales para centros."
+    enlace: "https://smartphonefreechildhood.org/resources"
+    fuente: ampliacion
+    verificar: false
+
+# Lista cerrada de temas (slug: etiqueta visible)
+TEMAS:
+  retrasar-movil: "Retrasar el móvil"
+  sueno: "Sueño"
+  atencion-aprendizaje: "Atención y aprendizaje"
+  salud-mental: "Salud mental"
+  autoestima-imagen: "Autoestima e imagen corporal"
+  redes-sociales: "Redes sociales"
+  uso-problematico: "Uso problemático y adicción"
+  pornografia: "Pornografía y contenido sexual"
+  ciberacoso-sextorsion: "Ciberacoso y sextorsión"
+  desinformacion: "Desinformación"
+  ia: "Inteligencia artificial"
+  privacidad-datos: "Privacidad y datos"
+  pantallas-aula: "Pantallas en el aula"
+  juego-naturaleza: "Juego libre y naturaleza"
+  lectura: "Lectura"
+  limites-crianza: "Límites y crianza"
+  ejemplo-adulto: "El ejemplo adulto"
+  relaciones-familia: "Vínculo y familia"
+  economia-atencion: "Economía de la atención"
+  debate: "Debate científico"

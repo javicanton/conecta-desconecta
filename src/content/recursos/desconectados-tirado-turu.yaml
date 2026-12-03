@@ -1,0 +1,24 @@
+id: desconectados-tirado-turu
+titulo: Desconectados
+tipo: libro
+autoria:
+  - Míriam Tirado
+  - Joan Turu
+anio: null
+idioma: es
+publico:
+  - infancia
+  - familias
+edad_min: 3
+temas:
+  - relaciones-familia
+  - ejemplo-adulto
+resumen: >-
+  Álbum ilustrado sobre una familia que pasa el día pegada a las pantallas y se va
+  distanciando sin darse cuenta. Sirve para hablar de cómo volver a conectar.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: >-
+  La guía lo cita en euskera (Deskonektatuta). Confirmar título y editorial en
+  castellano.

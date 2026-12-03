@@ -1,0 +1,18 @@
+id: criar-entre-pantallas
+titulo: Criar entre pantallas
+tipo: libro
+autoria:
+  - Jordi Nomen
+anio: null
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - limites-crianza
+resumen: Guía para acompañar a las nuevas generaciones en la era digital.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Página 15 del PDF con autorías desalineadas. Confirmar autoría.

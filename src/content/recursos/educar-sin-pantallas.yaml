@@ -1,0 +1,20 @@
+id: educar-sin-pantallas
+titulo: Educar sin pantallas
+tipo: libro
+autoria:
+  - Marta Prada
+anio: null
+idioma: es
+publico:
+  - familias
+edad_min: null
+temas:
+  - limites-crianza
+  - economia-atencion
+resumen: >-
+  Guía para dar un lugar sano a las pantallas en la vida de los hijos, poniendo el foco
+  en el tiempo y la atención.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Emparejamiento título-autora deducido por el orden del PDF.

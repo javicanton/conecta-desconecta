@@ -1,0 +1,30 @@
+id: capital-literario-hogar
+titulo: El capital literario del hogar (Garach Gómez, 2024; Gardner, 2024; Galea et al., 2025)
+tipo: estudio
+autoria:
+  - Garach Gómez
+  - Gardner
+  - Galea et al.
+anio: 2025
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - lectura
+  - relaciones-familia
+resumen: >-
+  Hallazgo de la guía que sintetiza tres referencias. Conviene separarlas en fichas
+  propias cuando se localicen.
+hallazgo: >-
+  Más libros en casa se asocia con mejor desarrollo y éxito educativo, pero lo decisivo
+  es que se usen en lectura compartida, con mayor beneficio relativo en familias de
+  menos recursos.
+referencia: Garach Gómez (2024); Gardner (2024); Galea et al. (2025)
+doi: ''
+nivel_evidencia: null
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: 'Tres citas incompletas: localizar y, si procede, dividir en tres fichas.'

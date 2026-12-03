@@ -1,0 +1,22 @@
+id: altxa-burua
+titulo: Altxa Burua
+tipo: organizacion
+autoria: []
+anio: null
+idioma: bilingue
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - retrasar-movil
+  - limites-crianza
+resumen: >-
+  Movimiento de familias, centros educativos y especialistas que promueve un uso
+  saludable de los dispositivos y retrasar el acceso a internet. Autor de la guía de la
+  que parte este repositorio.
+enlace: https://altxaburua.eus
+ambito: País Vasco
+contacto: altxaburua@altxaburua.eus
+fuente: guia-altxa-burua
+verificar: false

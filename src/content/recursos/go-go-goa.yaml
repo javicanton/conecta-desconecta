@@ -1,0 +1,20 @@
+id: go-go-goa
+titulo: Go, go, Goa!
+tipo: libro
+autoria:
+  - Míriam Tirado
+  - Sheila de la Maza
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 9
+temas:
+  - salud-mental
+  - relaciones-familia
+resumen: >-
+  Serie juvenil que sigue a Goa en los cambios de la preadolescencia: amistades, familia
+  y emociones.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

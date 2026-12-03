@@ -1,0 +1,24 @@
+id: la-generacion-ansiosa
+titulo: La generación ansiosa
+tipo: libro
+autoria:
+  - Jonathan Haidt
+anio: 2024
+idioma: es
+publico:
+  - familias
+  - docentes
+  - adultos
+edad_min: null
+temas:
+  - salud-mental
+  - redes-sociales
+  - retrasar-movil
+  - juego-naturaleza
+resumen: >-
+  Defiende que el paso de una infancia basada en el juego a otra basada en el móvil
+  explica el aumento del malestar adolescente. Es el referente del movimiento, y su
+  tesis causal está en debate académico.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

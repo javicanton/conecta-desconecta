@@ -1,0 +1,22 @@
+id: podcast-nerabeen-garrasia
+titulo: Nerabeen garrasia
+tipo: podcast
+autoria:
+  - Telmo Lazkano
+  - Maitane Ormazabal
+anio: null
+idioma: bilingue
+publico:
+  - familias
+  - docentes
+  - profesionales
+edad_min: null
+temas:
+  - salud-mental
+resumen: >-
+  Podcast para canalizar los problemas de salud mental de adolescentes en etapas de
+  cambio y vulnerabilidad.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Completar enlace y confirmar autoría.

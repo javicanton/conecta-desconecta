@@ -1,0 +1,30 @@
+id: madigan-2019-desarrollo
+titulo: >-
+  Association Between Screen Time and Children's Performance on a Developmental
+  Screening Test
+tipo: estudio
+autoria:
+  - Sheri Madigan
+  - Dillon Browne
+  - Nicole Racine
+  - Camille Mori
+  - Suzanne Tough
+anio: 2019
+idioma: en
+publico:
+  - profesionales
+  - familias
+edad_min: null
+temas:
+  - atencion-aprendizaje
+resumen: Estudio longitudinal con unas 2.400 familias canadienses.
+hallazgo: >-
+  Más tiempo de pantalla a los 2 y 3 años predice peores resultados en pruebas de
+  desarrollo un año después, y no al revés.
+referencia: Madigan S, et al. JAMA Pediatrics. 2019;173(3):244-250.
+doi: 10.1001/jamapediatrics.2018.5056
+nivel_evidencia: longitudinal
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar DOI.

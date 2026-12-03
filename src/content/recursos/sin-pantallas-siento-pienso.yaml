@@ -1,0 +1,20 @@
+id: sin-pantallas-siento-pienso
+titulo: Sin pantallas siento y pienso mejor
+tipo: libro
+autoria:
+  - Francisco Villar Cabeza
+anio: null
+idioma: es
+publico:
+  - adolescencia
+edad_min: 12
+temas:
+  - uso-problematico
+  - atencion-aprendizaje
+  - salud-mental
+resumen: >-
+  Libro dirigido a adolescentes que explica cómo afectan las pantallas al cerebro y
+  anima a desconectar.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

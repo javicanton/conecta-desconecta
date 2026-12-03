@@ -1,0 +1,22 @@
+id: sisifo-y-las-redes
+titulo: Sísifo y las redes sociales
+tipo: libro
+autoria:
+  - Julen Linazasoro
+anio: null
+idioma: es
+publico:
+  - adultos
+  - familias
+edad_min: null
+temas:
+  - redes-sociales
+  - salud-mental
+  - uso-problematico
+resumen: >-
+  Reflexión sobre la percepción digital, la distorsión de la realidad y la adicción que
+  pueden generar las redes.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Emparejamiento título-autor deducido por el orden del PDF.

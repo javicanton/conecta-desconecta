@@ -1,0 +1,21 @@
+id: crecer-en-el-asombro
+titulo: 'Crecer en el asombro: la emoción olvidada'
+tipo: libro
+autoria:
+  - Miguel Salas Díaz
+anio: null
+idioma: es
+publico:
+  - familias
+  - adultos
+edad_min: null
+temas:
+  - atencion-aprendizaje
+  - juego-naturaleza
+resumen: >-
+  Recupera el asombro como emoción esencial en un mundo acelerado y saturado de
+  estímulos.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Emparejamiento título-autor deducido por el orden del PDF.

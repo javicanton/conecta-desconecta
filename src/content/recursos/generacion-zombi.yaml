@@ -1,0 +1,21 @@
+id: generacion-zombi
+titulo: Generación zombi
+tipo: libro
+autoria:
+  - Miguel Ángel Martínez-González
+anio: null
+idioma: es
+publico:
+  - familias
+edad_min: null
+temas:
+  - sueno
+  - salud-mental
+  - uso-problematico
+resumen: >-
+  Analiza el impacto de las pantallas en el sueño, la educación y el bienestar, y
+  propone soluciones.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar emparejamiento título-autor.

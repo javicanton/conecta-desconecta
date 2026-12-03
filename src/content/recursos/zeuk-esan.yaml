@@ -1,0 +1,21 @@
+id: zeuk-esan
+titulo: Zeuk esan (Servicio de ayuda a la infancia y la adolescencia)
+tipo: organizacion
+autoria:
+  - Gobierno Vasco
+anio: null
+idioma: bilingue
+publico:
+  - infancia
+  - adolescencia
+  - familias
+edad_min: null
+temas:
+  - salud-mental
+  - ciberacoso-sextorsion
+resumen: Servicio público de ayuda del Gobierno Vasco para niños, niñas y adolescentes.
+enlace: https://www.euskadi.eus/gobierno-vasco/telefono-ayuda-infancia-adolescencia/inicio/
+ambito: País Vasco
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La URL del PDF está mal formada. Comprobar enlace y teléfono.

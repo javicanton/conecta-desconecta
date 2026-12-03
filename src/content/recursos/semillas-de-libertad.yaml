@@ -1,0 +1,21 @@
+id: semillas-de-libertad
+titulo: Semillas de libertad. Las leyes naturales de la infancia y la adolescencia
+tipo: libro
+autoria:
+  - Telmo Lazkano
+anio: null
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - salud-mental
+  - atencion-aprendizaje
+resumen: >-
+  Recorre las conexiones entre silencio precoz, atención esquiva, desmotivación y
+  angustia juvenil.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Emparejamiento título-autor y resumen deducidos del PDF.

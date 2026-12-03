@@ -1,0 +1,26 @@
+id: adolescencia-serie
+titulo: Adolescencia
+tipo: audiovisual
+autoria:
+  - Jack Thorne
+  - Stephen Graham
+  - Philip Barantini (dir.)
+anio: 2025
+idioma: es
+publico:
+  - adultos
+  - familias
+  - docentes
+edad_min: 16
+temas:
+  - redes-sociales
+  - salud-mental
+  - ciberacoso-sextorsion
+resumen: >-
+  Un chico de 13 años es detenido por el asesinato de una compañera. Muestra la
+  influencia de la 'manosfera' y la distancia entre adultos y adolescentes.
+enlace: ''
+formato: serie
+plataforma: Netflix
+fuente: guia-altxa-burua
+verificar: false

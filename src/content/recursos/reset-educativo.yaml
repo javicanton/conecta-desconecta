@@ -1,0 +1,21 @@
+id: reset-educativo
+titulo: Reset educativo
+tipo: libro
+autoria:
+  - Telmo Lazkano
+anio: null
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - pantallas-aula
+  - privacidad-datos
+resumen: >-
+  Parte de una pregunta de una madre y maestra: cómo ha llegado un Chromebook de una
+  multinacional de datos al centro de su casa. Crítica de la digitalización escolar.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Página 15 del PDF con autorías desalineadas. Confirmar autoría.

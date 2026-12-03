@@ -1,0 +1,20 @@
+id: desconecta-masip
+titulo: Desconecta
+tipo: libro
+autoria:
+  - Marc Masip
+anio: null
+idioma: es
+publico:
+  - adultos
+  - familias
+edad_min: null
+temas:
+  - uso-problematico
+  - ejemplo-adulto
+resumen: >-
+  Propone una 'dieta digital' a partir de casos reales de uso problemático del móvil,
+  con un test para situarse.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

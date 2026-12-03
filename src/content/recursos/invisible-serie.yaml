@@ -1,0 +1,21 @@
+id: invisible-serie
+titulo: Invisible (serie)
+tipo: audiovisual
+autoria:
+  - Paco Caballero (dir.)
+anio: 2024
+idioma: es
+publico:
+  - adolescencia
+  - familias
+edad_min: 12
+temas:
+  - ciberacoso-sextorsion
+  - salud-mental
+resumen: Adaptación de la novela de Eloy Moreno sobre acoso escolar.
+enlace: ''
+formato: serie
+plataforma: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar año y plataforma.

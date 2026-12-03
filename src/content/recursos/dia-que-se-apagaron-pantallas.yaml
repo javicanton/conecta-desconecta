@@ -1,0 +1,21 @@
+id: dia-que-se-apagaron-pantallas
+titulo: El día que se apagaron las pantallas
+tipo: libro
+autoria:
+  - Danny Wallace
+  - Gemma Correll
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 10
+temas:
+  - uso-problematico
+  - relaciones-familia
+resumen: >-
+  Una mañana deja de funcionar todo lo que tiene pantalla en casa de Stella, y después
+  en el planeta entero. Comedia sobre la dependencia digital.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: En el PDF el título aparece desplazado. Confirmar emparejamiento título-autoría.

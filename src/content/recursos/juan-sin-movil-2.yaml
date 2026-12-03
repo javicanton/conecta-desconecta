@@ -1,0 +1,19 @@
+id: juan-sin-movil-2
+titulo: Juan sin móvil (segunda parte)
+tipo: libro
+autoria:
+  - José Vicente Sarmiento
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 9
+temas:
+  - retrasar-movil
+resumen: >-
+  Continuación de las aventuras de Juan: un reloj que no es solo un reloj, un amigo
+  nuevo y el mundo cambiando alrededor.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar título exacto de la segunda entrega.

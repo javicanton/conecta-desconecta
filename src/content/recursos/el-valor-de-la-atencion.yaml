@@ -1,0 +1,20 @@
+id: el-valor-de-la-atencion
+titulo: El valor de la atención
+tipo: libro
+autoria:
+  - Johann Hari
+anio: 2023
+idioma: es
+publico:
+  - adultos
+  - familias
+edad_min: null
+temas:
+  - economia-atencion
+  - atencion-aprendizaje
+resumen: >-
+  Investigación periodística sobre la crisis de la atención: quién nos la roba y cómo
+  recuperarla.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

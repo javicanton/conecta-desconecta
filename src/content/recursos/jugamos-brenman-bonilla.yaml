@@ -1,0 +1,21 @@
+id: jugamos-brenman-bonilla
+titulo: ¿Jugamos?
+tipo: libro
+autoria:
+  - Ilan Brenman
+  - Rocio Bonilla
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 3
+temas:
+  - juego-naturaleza
+  - relaciones-familia
+resumen: >-
+  Pedro responde siempre que 'ya está jugando' con la consola, hasta que descubre todo
+  el juego libre y compartido que se está perdiendo.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: 'La guía escribe ''Ilon''. El autor es Ilan Brenman: confirmar.'

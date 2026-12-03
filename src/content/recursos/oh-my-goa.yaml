@@ -1,0 +1,20 @@
+id: oh-my-goa
+titulo: Oh my Goa!
+tipo: libro
+autoria:
+  - Míriam Tirado
+  - Sheila de la Maza
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 10
+temas:
+  - salud-mental
+  - relaciones-familia
+resumen: >-
+  Segunda entrega de Goa: tensiones en casa, notas que bajan y la importancia de tener
+  amistades cerca.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

@@ -1,0 +1,19 @@
+id: zerua-lapurtu-dute
+titulo: Zerua lapurtu dute!
+tipo: libro
+autoria:
+  - Leire Bilbao
+  - Irrimarra
+anio: null
+idioma: eu
+publico:
+  - infancia
+edad_min: 3
+temas:
+  - juego-naturaleza
+resumen: >-
+  Pirritx, Porrotx y Marimotots salen a buscar las estrellas que han desaparecido del
+  cielo. Cuento en euskera que invita a mirar arriba.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

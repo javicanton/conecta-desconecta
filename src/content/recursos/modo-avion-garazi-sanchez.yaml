@@ -1,0 +1,21 @@
+id: modo-avion-garazi-sanchez
+titulo: Modo avión
+tipo: audiovisual
+autoria:
+  - Garazi Sánchez
+anio: null
+idioma: es
+publico:
+  - adolescencia
+  - adultos
+edad_min: 12
+temas:
+  - uso-problematico
+  - ejemplo-adulto
+resumen: Experimento personal de desconexión digital contado en primera persona.
+enlace: ''
+formato: documental
+plataforma: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar formato, cadena (¿EITB?) y año.

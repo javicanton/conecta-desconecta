@@ -1,0 +1,23 @@
+id: linea-017
+titulo: 017 · Tu Ayuda en Ciberseguridad
+tipo: organizacion
+autoria:
+  - INCIBE
+anio: null
+idioma: es
+publico:
+  - familias
+  - adolescencia
+  - docentes
+edad_min: null
+temas:
+  - ciberacoso-sextorsion
+  - privacidad-datos
+resumen: >-
+  Línea gratuita y confidencial de INCIBE para dudas e incidentes de ciberseguridad,
+  también para menores y familias.
+enlace: https://www.incibe.es/linea-de-ayuda-en-ciberseguridad
+ambito: Estatal
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar URL.

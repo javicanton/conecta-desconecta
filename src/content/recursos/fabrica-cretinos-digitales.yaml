@@ -1,0 +1,21 @@
+id: fabrica-cretinos-digitales
+titulo: La fábrica de cretinos digitales
+tipo: libro
+autoria:
+  - Michel Desmurget
+anio: 2020
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - atencion-aprendizaje
+  - sueno
+  - lectura
+resumen: >-
+  Un neurocientífico repasa estudios sobre los efectos del consumo recreativo de
+  pantallas en el desarrollo y el rendimiento escolar. Tono muy combativo.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

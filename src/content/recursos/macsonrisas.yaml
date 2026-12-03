@@ -1,0 +1,20 @@
+id: macsonrisas
+titulo: Macsonrisas
+tipo: organizacion
+autoria: []
+anio: null
+idioma: bilingue
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - redes-sociales
+  - privacidad-datos
+resumen: >-
+  Asociación que trabaja para proteger a los menores en el mundo digital y hacer de
+  internet un lugar más seguro.
+enlace: https://www.macsonrisas.es
+ambito: País Vasco
+fuente: guia-altxa-burua
+verificar: false

@@ -1,0 +1,20 @@
+id: podcast-efecto-pantalla
+titulo: Efecto pantalla
+tipo: podcast
+autoria: []
+anio: null
+idioma: bilingue
+publico:
+  - familias
+edad_min: null
+temas:
+  - salud-mental
+  - pantallas-aula
+  - uso-problematico
+resumen: >-
+  Podcast para familias preocupadas por los efectos de móviles, tabletas y chromebooks
+  en la salud física y mental.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Completar enlace y autoría.

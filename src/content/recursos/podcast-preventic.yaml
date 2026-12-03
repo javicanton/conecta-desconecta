@@ -1,0 +1,17 @@
+id: podcast-preventic
+titulo: PrevenTIC
+tipo: podcast
+autoria: []
+anio: null
+idioma: bilingue
+publico:
+  - familias
+edad_min: null
+temas:
+  - redes-sociales
+  - uso-problematico
+resumen: Podcast que alerta de los riesgos que pueden esconder las TIC y las redes sociales.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Completar enlace y autoría.

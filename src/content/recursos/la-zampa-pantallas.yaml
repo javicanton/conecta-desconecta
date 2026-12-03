@@ -1,0 +1,22 @@
+id: la-zampa-pantallas
+titulo: La zampa pantallas
+tipo: libro
+autoria:
+  - Helen Docherty
+  - Thomas Docherty
+  - Marta Armengol (trad.)
+anio: null
+idioma: es
+publico:
+  - infancia
+edad_min: 3
+temas:
+  - juego-naturaleza
+  - relaciones-familia
+resumen: >-
+  Zampa quiere hacer amigos, pero todos están mirando el móvil. Cuando las pantallas
+  empiezan a desaparecer, el mundo se vuelve divertido.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La guía escribe 'Marta Armangol'. Confirmar nombre de la traductora.

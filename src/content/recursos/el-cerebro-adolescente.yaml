@@ -1,0 +1,20 @@
+id: el-cerebro-adolescente
+titulo: El cerebro adolescente
+tipo: libro
+autoria:
+  - David Bueno Torrens
+anio: null
+idioma: es
+publico:
+  - familias
+  - docentes
+edad_min: null
+temas:
+  - salud-mental
+  - atencion-aprendizaje
+resumen: >-
+  Explica por qué el cerebro adolescente es a la vez más fuerte y más vulnerable que en
+  otras etapas.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

@@ -1,0 +1,26 @@
+id: braghieri-2022-facebook-universidades
+titulo: Social Media and Mental Health
+tipo: estudio
+autoria:
+  - Luca Braghieri
+  - Ro'ee Levy
+  - Alexey Makarin
+anio: 2022
+idioma: en
+publico:
+  - profesionales
+edad_min: null
+temas:
+  - redes-sociales
+  - salud-mental
+resumen: 'Estudio cuasiexperimental: uno de los argumentos causales más citados.'
+hallazgo: >-
+  La llegada escalonada de Facebook a las universidades de EE. UU. se asocia con un
+  empeoramiento de la salud mental del alumnado, especialmente depresión.
+referencia: Braghieri L, Levy R, Makarin A. American Economic Review. 2022;112(11):3660-3693.
+doi: 10.1257/aer.20211218
+nivel_evidencia: experimental
+enlace: ''
+fuente: ampliacion
+verificar: true
+nota_verificacion: Comprobar DOI y nivel (cuasiexperimental).

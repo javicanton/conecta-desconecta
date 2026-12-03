@@ -1,0 +1,20 @@
+id: klik-belaunaldia
+titulo: Klik belaunaldia
+tipo: audiovisual
+autoria: []
+anio: null
+idioma: eu
+publico:
+  - familias
+  - docentes
+edad_min: 12
+temas:
+  - redes-sociales
+  - uso-problematico
+resumen: Documental en euskera sobre la generación que crece pegada a la pantalla.
+enlace: ''
+formato: documental
+plataforma: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Completar autoría, año y plataforma (¿EITB?).

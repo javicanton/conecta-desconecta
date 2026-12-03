@@ -1,0 +1,9 @@
+# Etiqueta visible de cada tipo de recurso.
+libro: Libro
+estudio: Estudio
+informe: Informe
+guia: Guía
+herramienta: Herramienta
+audiovisual: Audiovisual
+podcast: Podcast
+organizacion: Organización

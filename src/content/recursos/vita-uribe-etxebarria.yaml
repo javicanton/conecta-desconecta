@@ -1,0 +1,18 @@
+id: vita-uribe-etxebarria
+titulo: Vita
+tipo: libro
+autoria:
+  - Xabi Uribe-Etxebarria
+anio: null
+idioma: es
+publico:
+  - adultos
+edad_min: null
+temas:
+  - ia
+resumen: >-
+  Ensayo sobre la frontera cada vez más difusa entre lo vivo y lo artificial en la era
+  de la IA.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

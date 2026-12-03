@@ -1,0 +1,20 @@
+id: el-enemigo-conoce-el-sistema
+titulo: El enemigo conoce el sistema
+tipo: libro
+autoria:
+  - Marta Peirano
+anio: 2019
+idioma: es
+publico:
+  - adultos
+edad_min: null
+temas:
+  - economia-atencion
+  - privacidad-datos
+  - desinformacion
+resumen: >-
+  Ensayo periodístico sobre poder, infraestructura de internet, manipulación y economía
+  de la atención.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

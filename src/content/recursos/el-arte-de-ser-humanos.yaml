@@ -1,0 +1,20 @@
+id: el-arte-de-ser-humanos
+titulo: El arte de ser humanos
+tipo: libro
+autoria:
+  - David Bueno Torrens
+anio: null
+idioma: es
+publico:
+  - familias
+  - docentes
+  - adultos
+edad_min: null
+temas:
+  - atencion-aprendizaje
+resumen: >-
+  Ensayo que une neurociencia y humanismo para defender la creatividad y el pensamiento
+  crítico.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

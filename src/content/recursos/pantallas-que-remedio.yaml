@@ -1,0 +1,21 @@
+id: pantallas-que-remedio
+titulo: Pantallas, ¿qué remedio?
+tipo: libro
+autoria:
+  - Javier Álvarez
+anio: null
+idioma: es
+publico:
+  - familias
+edad_min: null
+temas:
+  - limites-crianza
+  - relaciones-familia
+  - desinformacion
+resumen: >-
+  Propone la conversación en familia como remedio para convivir con pensamiento crítico
+  en un entorno lleno de pantallas.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La guía escribe 'Javier Alvares'. Confirmar autoría.

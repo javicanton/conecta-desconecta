@@ -1,0 +1,22 @@
+id: el-nino-y-el-telefono
+titulo: El niño y el teléfono
+tipo: libro
+autoria:
+  - Mae Mendoza
+  - Natalia Urquía
+anio: null
+idioma: es
+publico:
+  - infancia
+  - familias
+edad_min: 8
+temas:
+  - retrasar-movil
+  - uso-problematico
+  - relaciones-familia
+resumen: >-
+  Un niño recibe un móvil por su cumpleaños y el aparato va ocupando el lugar de todo lo
+  que quiere. Relato sobre la soledad y el reencuentro con el mundo real.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: false

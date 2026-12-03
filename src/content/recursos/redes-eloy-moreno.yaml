@@ -1,0 +1,21 @@
+id: redes-eloy-moreno
+titulo: Redes
+tipo: libro
+autoria:
+  - Eloy Moreno
+anio: null
+idioma: es
+publico:
+  - adolescencia
+edad_min: 12
+temas:
+  - redes-sociales
+  - autoestima-imagen
+  - salud-mental
+resumen: >-
+  Una adolescente se compara con las vidas perfectas de las influencers y se siente cada
+  vez peor. Edición en euskera: Sareak.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: Confirmar título en castellano y año.

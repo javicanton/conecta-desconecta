@@ -1,0 +1,22 @@
+id: tiburon-de-internet
+titulo: El tiburón de internet
+tipo: libro
+autoria:
+  - Alejandro Villena
+  - Paula Marco
+anio: null
+idioma: es
+publico:
+  - infancia
+  - familias
+edad_min: 8
+temas:
+  - pornografia
+  - ciberacoso-sextorsion
+resumen: >-
+  Cómic en el que Álex, buceando en el 'océano digital', se topa con peligros como el
+  contenido sexual inapropiado. Para hablar de riesgos con peques.
+enlace: ''
+fuente: guia-altxa-burua
+verificar: true
+nota_verificacion: La guía escribe 'Alejando'. Confirmar edad recomendada (+7 o +8).
