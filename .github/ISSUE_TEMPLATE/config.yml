@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Criterios de inclusión
+    url: https://github.com/javicanton/conecta-desconecta/blob/main/CONTRIBUTING.md
+    about: Léelos antes de proponer un recurso.

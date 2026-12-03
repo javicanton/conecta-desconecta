@@ -1,0 +1,129 @@
+name: Proponer un recurso
+description: Sugiere un libro, un estudio, una guía u otro recurso para el catálogo.
+title: "Propuesta: "
+labels: ["propuesta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        El resumen tiene que estar escrito con tus palabras. No copies la sinopsis de la editorial.
+        Nada se publica hasta que una persona mantenedora marque la propuesta como aprobada y se fusione el pull request.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Libro
+        - Estudio
+        - Informe
+        - Guía
+        - Herramienta
+        - Audiovisual
+        - Podcast
+        - Organización
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+    validations:
+      required: true
+  - type: textarea
+    id: autoria
+    attributes:
+      label: Autoría
+      description: Una persona o entidad por línea, o separadas por punto y coma. Puede quedar vacío.
+  - type: input
+    id: anio
+    attributes:
+      label: Año
+      placeholder: "2024"
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace
+      description: Dirección de la ficha oficial, el artículo o la organización. Vacío si todavía no la tienes.
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: Idioma
+      description: Los recursos tienen que estar en castellano o tener edición en castellano, salvo los estudios.
+      options:
+        - Castellano
+        - Euskera
+        - Inglés
+        - Catalán
+        - Gallego
+        - Bilingüe
+      default: 0
+    validations:
+      required: true
+  - type: checkboxes
+    id: publico
+    attributes:
+      label: Público
+      options:
+        - label: Familias
+        - label: Docentes
+        - label: Infancia
+        - label: Adolescencia
+        - label: Profesionales
+        - label: Adultos
+    validations:
+      required: true
+  - type: input
+    id: edad_min
+    attributes:
+      label: Edad mínima
+      description: Déjalo vacío si el recurso es para personas adultas.
+  - type: checkboxes
+    id: temas
+    attributes:
+      label: Temas
+      description: Marca los que correspondan. La lista es la de src/data/temas.yaml.
+      options:
+        - label: Retrasar el móvil
+        - label: Sueño
+        - label: Atención y aprendizaje
+        - label: Salud mental
+        - label: Autoestima e imagen corporal
+        - label: Redes sociales
+        - label: Uso problemático y adicción
+        - label: Pornografía y contenido sexual
+        - label: Ciberacoso y sextorsión
+        - label: Desinformación
+        - label: Inteligencia artificial
+        - label: Privacidad y datos
+        - label: Pantallas en el aula
+        - label: Juego libre y naturaleza
+        - label: Lectura
+        - label: Límites y crianza
+        - label: El ejemplo adulto
+        - label: Vínculo y familia
+        - label: Economía de la atención
+        - label: Debate científico
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por qué lo recomiendas
+      description: Con tus palabras. Revisado, puede convertirse en el resumen de la ficha.
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      description: Solo para estudios e informes.
+  - type: textarea
+    id: hallazgo
+    attributes:
+      label: Hallazgo
+      description: Solo para estudios e informes. Una o dos frases con el resultado principal.
+  - type: input
+    id: contacto
+    attributes:
+      label: Nombre o contacto
+      description: Opcional. No se publica en la ficha.

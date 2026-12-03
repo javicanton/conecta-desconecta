@@ -1,0 +1,29 @@
+name: Corregir un recurso
+description: Señala un error en una ficha ya publicada.
+title: "Corrección: "
+labels: ["correccion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Indica el id de la ficha (el final de su dirección) y la fuente que sostiene el cambio.
+  - type: input
+    id: recurso_id
+    attributes:
+      label: Id del recurso
+      description: El slug de la ficha, por ejemplo desconecta-masip.
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué está mal
+    validations:
+      required: true
+  - type: textarea
+    id: fuente_correccion
+    attributes:
+      label: Fuente de la corrección
+      description: Enlace, página o referencia que sostiene el cambio.
+    validations:
+      required: true

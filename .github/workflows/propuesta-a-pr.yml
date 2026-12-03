@@ -1,0 +1,46 @@
+name: Propuesta aprobada
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  ficha:
+    if: github.event.label.name == 'aprobado' && contains(join(github.event.issue.labels.*.name, ','), 'propuesta')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Dependencias
+        run: npm ci
+
+      - name: Convertir el formulario en una ficha
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: node scripts/issue-a-yaml.mjs
+
+      - name: Abrir pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "Añade el recurso propuesto en #${{ github.event.issue.number }}"
+          branch: propuesta-${{ github.event.issue.number }}
+          delete-branch: true
+          title: "Recurso propuesto en #${{ github.event.issue.number }}"
+          body: |
+            Ficha generada a partir de #${{ github.event.issue.number }} con `fuente: contribucion` y `verificar: true`.
+            Hay que revisar autoría, enlace y resumen. No se publica hasta fusionar este pull request.
+          add-paths: |
+            src/content/recursos/*.yaml
+            src/data/orden.yaml
