@@ -5,7 +5,7 @@ import '@fontsource/source-serif-4/latin-400-italic.css';
 import '@fontsource/source-serif-4/latin-400.css';
 import '@fontsource/source-serif-4/latin-600.css';
 import { t } from '../i18n';
-import { absoluta } from '../lib/rutas';
+import { absoluta, url } from '../lib/rutas';
 import { jsonSeguro } from '../lib/schema';
 import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
@@ -53,6 +53,7 @@ const descripcionCorta = descripcion.length > 220 ? `${descripcion.slice(0, 217)
     <meta name="twitter:description" content={descripcionCorta} />
     <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <meta name="generator" content={Astro.generator} />
     {jsonLd && <script type="application/ld+json" set:html={jsonSeguro(jsonLd)} />}
   </head>

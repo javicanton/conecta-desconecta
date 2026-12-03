@@ -1,4 +1,5 @@
 ---
+import Logo from './Logo.astro';
 import { t } from '../i18n';
 import { url } from '../lib/rutas';
 
@@ -19,9 +20,7 @@ function vigente(href: string): boolean {
 <header class="cabecera" data-pagefind-ignore="all">
   <div class="cabecera-interior">
     <a class="marca" href={url('')} aria-label={`${t('meta.nombre')}, ${t('nav.inicio')}`}>
-      <span class="marca-on">Conecta</span>
-      <span aria-hidden="true">·</span>
-      <span class="marca-off">Desconecta</span>
+      <Logo />
     </a>
     <nav aria-label={t('nav.menu')}>
       <ul>

@@ -1,0 +1,30 @@
+---
+interface Props {
+  variante?: 'horizontal' | 'compacta' | 'mono';
+}
+const { variante = 'horizontal' } = Astro.props;
+const mono = variante === 'mono';
+const compacta = variante === 'compacta';
+---
+
+<span class:list={['logo', mono && 'logo--mono', compacta && 'logo--compacta']}>
+  {!compacta && <span class="logo-palabra tinta-on">Conecta</span>}
+  <svg class="interruptor" viewBox="0 0 132 40" aria-hidden="true">
+    <g class="simbolo-on">
+      <circle cx="8" cy="14" r="2.7" />
+      <circle cx="24" cy="14" r="2.7" />
+      <path
+        d="M3.2 29.2c.4-5.4 2.3-8.2 5.6-8.6 1.3 1.8 3.2 2.8 5.2 2.8s3.9-1 5.2-2.8c3.3.4 5.2 3.2 5.6 8.6.2 1.5-1 2.4-2.3 2.4H5.5c-1.3 0-2.5-.9-2.3-2.4Z"
+      ></path>
+    </g>
+    <rect class="pista" x="36" y="11" width="60" height="18" rx="9"></rect>
+    <circle class="mando" cx="47" cy="20" r="6.2"></circle>
+    <g class="simbolo-off" fill="none" stroke-width="1.6" stroke-linecap="round">
+      <path d="M104 16.5a7 7 0 0 1 10.2-.4"></path>
+      <path d="M106.4 19.4a3.8 3.8 0 0 1 5.2 0"></path>
+      <path d="M109.2 22.2h.1" stroke-width="2.2"></path>
+      <path d="M103.5 13.2 116.2 26"></path>
+    </g>
+  </svg>
+  {!compacta && <span class="logo-palabra tinta-off">Desconecta</span>}
+</span>

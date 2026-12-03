@@ -183,7 +183,7 @@ a:hover {
 
 .marca {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.35rem;
   color: inherit;
   text-decoration: none;
@@ -678,12 +678,17 @@ button.boton {
   color: var(--ink-soft);
 }
 
+.marca {
+  text-decoration: none;
+  color: inherit;
+}
+
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.4rem;
   color: inherit;
-  text-decoration: none;
 }
 
 .logo-palabra {
@@ -691,24 +696,52 @@ button.boton {
   font-weight: 600;
   font-size: 1.2rem;
   letter-spacing: -0.02em;
+  line-height: 1;
 }
 
 .interruptor {
-  width: 7.4rem;
-  height: 2.4rem;
+  width: 132px;
+  height: 40px;
   display: block;
   overflow: visible;
+  flex: none;
+}
+
+.simbolo-on {
+  fill: var(--accent);
+}
+
+.pista {
+  fill: var(--line);
 }
 
 .mando {
-  transform: translateX(34px);
+  fill: var(--off);
+  transform: translateX(38px);
   transition: transform 280ms ease, fill 280ms ease;
 }
 
-.logo:hover .mando,
-.logo:focus-visible .mando {
+.simbolo-off {
+  stroke: var(--off);
+}
+
+.marca:hover .mando,
+.marca:focus-visible .mando {
   transform: translateX(0);
   fill: var(--accent);
+}
+
+.logo--mono .simbolo-on,
+.logo--mono .mando,
+.logo--mono .logo-palabra {
+  fill: currentColor;
+  color: currentColor;
+}
+
+.logo--mono .simbolo-off,
+.logo--mono .pista {
+  stroke: currentColor;
+  fill: currentColor;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -774,11 +807,21 @@ button.boton {
   .tinta-on,
   .tinta-off,
   .marca-on,
-  .marca-off {
+  .marca-off,
+  .logo-palabra {
     color: #000;
   }
 
+  .simbolo-on,
   .mando {
     fill: #000;
+  }
+
+  .pista {
+    fill: #d9d9d9;
+  }
+
+  .simbolo-off {
+    stroke: #000;
   }
 }
