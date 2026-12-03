@@ -1,10 +1,25 @@
 ---
 import Tarjeta from '../../components/Tarjeta.astro';
-import { getRecursos } from '../../lib/catalogo';
+import { getRecursos, mapaTemas, mapaTipos, NIVELES } from '../../lib/catalogo';
+import { FRANJAS } from '../../lib/edad';
 import { t } from '../../i18n';
+import { url } from '../../lib/rutas';
 import Base from '../../layouts/Base.astro';
 
 const lista = await getRecursos();
+const tipos = mapaTipos();
+const temas = mapaTemas();
+const idiomas = [...new Set(lista.map((entrada) => entrada.recurso.data.idioma))].sort();
+const publicos = ['familias', 'docentes', 'infancia', 'adolescencia', 'profesionales', 'adultos'] as const;
+const edades = [...FRANJAS.map((franja) => franja.id), 'adultos'] as const;
+
+const grupos = [
+  { nombre: 'tipo', leyenda: t('facetas.tipo'), opciones: Object.entries(tipos) },
+  { nombre: 'publico', leyenda: t('facetas.publico'), opciones: publicos.map((id) => [id, t(`publico.${id}`)] as const) },
+  { nombre: 'edad', leyenda: t('facetas.edad'), opciones: edades.map((id) => [id, t(`edad.${id}`)] as const) },
+  { nombre: 'tema', leyenda: t('facetas.tema'), opciones: Object.entries(temas) },
+  { nombre: 'idioma', leyenda: t('facetas.idioma'), opciones: idiomas.map((id) => [id, t(`idioma.${id}`)] as const) },
+] as const;
 ---
 
 <Base titulo={t('catalogo.titulo')} descripcion={t('catalogo.intro')} ruta="recursos/">
@@ -12,10 +27,74 @@ const lista = await getRecursos();
     <header class="hero">
       <h1>{t('catalogo.titulo')}</h1>
       <p>{t('catalogo.intro')}</p>
-      <p class="contador-resultados">{t('catalogo.resultados', { n: lista.length })}</p>
     </header>
-    <div class="rejilla" id="rejilla">
-      {lista.map((entrada) => <Tarjeta entrada={entrada} />)}
+    <div class="catalogo-cuerpo">
+      <form id="filtros" class="filtros" action={url('recursos/')} method="get">
+        <button
+          type="button"
+          class="boton boton-secundario filtros-toggle"
+          id="abrir-filtros"
+          aria-expanded="false"
+          aria-controls="panel-filtros"
+        >
+          {t('catalogo.filtros')}
+        </button>
+        <div id="panel-filtros" class="filtros-panel">
+          <label class="filtro-texto" for="q-catalogo">
+            {t('catalogo.buscar')}
+            <input id="q-catalogo" name="q" type="search" autocomplete="off" />
+          </label>
+          {
+            grupos.map((grupo) => (
+              <fieldset>
+                <legend>{grupo.leyenda}</legend>
+                {grupo.opciones.map(([valor, etiqueta]) => (
+                  <label>
+                    <input type="checkbox" name={grupo.nombre} value={valor} />
+                    <span>{etiqueta}</span>
+                  </label>
+                ))}
+              </fieldset>
+            ))
+          }
+          <fieldset id="filtro-evidencia" hidden>
+            <legend>{t('facetas.evidencia')}</legend>
+            {
+              NIVELES.map((nivel) => (
+                <label>
+                  <input type="checkbox" name="evidencia" value={nivel} />
+                  <span>{t(`niveles.${nivel}.nombre`)}</span>
+                </label>
+              ))
+            }
+          </fieldset>
+          <label class="filtro-orden" for="orden">
+            {t('catalogo.ordenar')}
+            <select id="orden" name="orden">
+              <option value="relevancia">{t('catalogo.relevancia')}</option>
+              <option value="titulo">{t('catalogo.tituloAz')}</option>
+              <option value="recientes">{t('catalogo.recientes')}</option>
+            </select>
+          </label>
+          <p><a href={url('recursos/')}>{t('catalogo.limpiar')}</a></p>
+        </div>
+      </form>
+      <div>
+        <div class="barra-resultados">
+          <p id="contador" class="contador-resultados" aria-live="polite" aria-atomic="true">
+            {t('catalogo.resultados', { n: lista.length })}
+          </p>
+        </div>
+        <p id="vacio" hidden>{t('catalogo.vacio')}</p>
+        <noscript><p>{t('catalogo.sinJs')}</p></noscript>
+        <div class="rejilla" id="rejilla">
+          {lista.map((entrada) => <Tarjeta entrada={entrada} />)}
+        </div>
+      </div>
     </div>
   </div>
 </Base>
+
+<script>
+  import '../../scripts/filtros';
+</script>
