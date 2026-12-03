@@ -67,8 +67,10 @@ const descripcionCorta = descripcion.length > 220 ? `${descripcion.slice(0, 217)
       <slot />
     </main>
     <Pie />
+    <p class="sr-only" data-aviso-seleccion aria-live="polite"></p>
     <script>
       import '../scripts/interaccion.ts';
+      import '../scripts/seleccion.ts';
     </script>
   </body>
 </html>

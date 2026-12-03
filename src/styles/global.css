@@ -678,6 +678,54 @@ button.boton {
   color: var(--ink-soft);
 }
 
+.cuenta:empty {
+  display: none;
+}
+
+.cuenta {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  margin-left: 0.3rem;
+  padding: 0 0.28rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--boton-texto);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.boton-seleccion {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.entrada-guia {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+.titulo-guia {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.qr-sitio {
+  margin: 2rem 0 0;
+}
+
+.qr-sitio svg {
+  width: 7.5rem;
+  height: 7.5rem;
+}
+
+.solo-impresion {
+  display: none;
+}
+
 .marca {
   text-decoration: none;
   color: inherit;
@@ -786,8 +834,23 @@ button.boton {
   .acciones,
   .filtros,
   .no-imprimir,
-  .saltar {
+  .saltar,
+  .boton-seleccion {
     display: none !important;
+  }
+
+  body:has(.guia) .cabecera,
+  body:has(.guia) .pie {
+    display: none !important;
+  }
+
+  body:has(.guia) .solo-impresion {
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .entrada-guia {
+    break-inside: avoid;
   }
 
   body,

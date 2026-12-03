@@ -5,10 +5,11 @@ import { url } from '../lib/rutas';
 
 const ruta = Astro.url.pathname;
 const enlaces = [
-  { href: url('recursos/'), texto: t('nav.recursos') },
-  { href: url('evidencia/'), texto: t('nav.evidencia') },
-  { href: url('sobre/'), texto: t('nav.sobre') },
-  { href: url('proponer/'), texto: t('nav.proponer') },
+  { href: url('recursos/'), texto: t('nav.recursos'), cuenta: false },
+  { href: url('evidencia/'), texto: t('nav.evidencia'), cuenta: false },
+  { href: url('seleccion/'), texto: t('nav.seleccion'), cuenta: true },
+  { href: url('sobre/'), texto: t('nav.sobre'), cuenta: false },
+  { href: url('proponer/'), texto: t('nav.proponer'), cuenta: false },
 ];
 
 function vigente(href: string): boolean {
@@ -29,6 +30,7 @@ function vigente(href: string): boolean {
             <li>
               <a href={enlace.href} aria-current={vigente(enlace.href) ? 'page' : undefined}>
                 {enlace.texto}
+                {enlace.cuenta && <span data-cuenta-seleccion class="cuenta"></span>}
               </a>
             </li>
           ))

@@ -1,0 +1,73 @@
+---
+import QRCode from 'qrcode';
+import Logo from '../components/Logo.astro';
+import { getRecursos, mapaTipos } from '../lib/catalogo';
+import { t } from '../i18n';
+import { absoluta } from '../lib/rutas';
+import Base from '../layouts/Base.astro';
+
+const lista = await getRecursos();
+const tipos = mapaTipos();
+const indice = lista.map(({ recurso }) => ({
+  id: recurso.id,
+  titulo: recurso.data.titulo,
+  autoria: recurso.data.autoria,
+  anio: recurso.data.anio,
+  resumen: recurso.data.resumen,
+  tipo: tipos[recurso.data.tipo] ?? recurso.data.tipo,
+}));
+const sitio = absoluta('');
+const qr = await QRCode.toString(sitio, {
+  type: 'svg',
+  margin: 1,
+  errorCorrectionLevel: 'M',
+  color: { dark: '#1C1917', light: '#00000000' },
+});
+const qrLimpio = qr.replace(/<\?xml[^>]*>/, '').replace(/fill="#1C1917"/g, 'fill="currentColor"');
+---
+
+<Base titulo={t('seleccion.titulo')} descripcion={t('seleccion.intro')} ruta="seleccion/">
+  <div class="envoltorio ficha guia">
+    <div class="solo-impresion marca-impresion">
+      <Logo variante="mono" />
+    </div>
+    <p class="no-imprimir">{t('seleccion.intro')}</p>
+    <h1
+      id="titulo-guia"
+      class="titulo-guia"
+      contenteditable="true"
+      spellcheck="false"
+      aria-label={t('seleccion.tituloEditable')}
+    >
+      {t('seleccion.tituloGuia')}
+    </h1>
+    <p class="guia-fecha">
+      {t('seleccion.fecha')}: <time id="fecha-guia"></time>
+    </p>
+    <p id="estado-guia" class="no-imprimir" aria-live="polite"></p>
+    <div class="acciones no-imprimir">
+      <button type="button" class="boton" id="imprimir-guia">{t('seleccion.imprimir')}</button>
+      <button type="button" class="boton boton-secundario" id="copiar-guia">{t('seleccion.copiar')}</button>
+      <button type="button" class="boton boton-secundario" id="guardar-guia" hidden>{t('seleccion.guardar')}</button>
+    </div>
+    <p id="aviso-guia" class="aviso no-imprimir" aria-live="polite"></p>
+    <div id="lista-guia"></div>
+    <figure class="qr-sitio">
+      <div set:html={qrLimpio} />
+      <figcaption>
+        {t('seleccion.qr')}: <span>{sitio}</span>
+      </figcaption>
+    </figure>
+  </div>
+  <script
+    type="application/json"
+    id="indice-recursos"
+    data-pagefind-ignore="all"
+    set:html={JSON.stringify(indice).replace(/</g, '\\u003c')}
+  ></script>
+</Base>
+
+<script>
+  import { iniciarGuia } from '../scripts/seleccion';
+  iniciarGuia();
+</script>
