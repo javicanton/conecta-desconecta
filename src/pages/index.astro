@@ -1,6 +1,7 @@
 ---
 import Buscador from '../components/Buscador.astro';
 import Tarjeta from '../components/Tarjeta.astro';
+import fotoHero from '../assets/hero-pantallas.jpg';
 import { contar, getRecursos, mapaTipos, ultimos } from '../lib/catalogo';
 import { t } from '../i18n';
 import { url, urlCatalogo } from '../lib/rutas';
@@ -42,13 +43,28 @@ const recorridos = [
 <Base titulo={t('meta.nombre')} descripcion={t('meta.descripcion')} ruta="">
   <div class="envoltorio">
     <section class="hero">
-      <p class="kicker">{t('meta.lema')}</p>
-      <h1>
-        <span class="tinta-on">Conecta</span>
-        <span aria-hidden="true"> · </span>
-        <span class="tinta-off">Desconecta</span>
-      </h1>
-      <p class="manifiesto">{t('inicio.manifiesto')}</p>
+      <div class="hero-texto">
+        <p class="kicker">{t('meta.lema')}</p>
+        <h1>
+          <span class="tinta-on">Conecta</span>
+          <span aria-hidden="true"> · </span>
+          <span class="tinta-off">Desconecta</span>
+        </h1>
+        <p class="manifiesto">{t('inicio.manifiesto')}</p>
+      </div>
+      <figure class="hero-foto">
+        <img
+          src={fotoHero.src}
+          width={fotoHero.width}
+          height={fotoHero.height}
+          alt={t('inicio.fotoAlt')}
+          decoding="async"
+          fetchpriority="high"
+        />
+        <figcaption>
+          <a href="https://unsplash.com/photos/qZenO_gQ7QA">{t('inicio.fotoCredito')}</a>
+        </figcaption>
+      </figure>
       <Buscador />
     </section>
 
