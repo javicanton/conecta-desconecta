@@ -1,0 +1,16 @@
+---
+import { t } from '../i18n';
+import { url } from '../lib/rutas';
+---
+
+<footer class="pie" data-pagefind-ignore="all">
+  <div class="pie-interior">
+    <p>{t('meta.lema')}</p>
+    <p>{t('pie.credito')}</p>
+    <p>
+      {t('pie.autor')}
+      <a href={url('sobre/')}>{t('nav.sobre')}</a>.
+      {t('pie.licencia')}
+    </p>
+  </div>
+</footer>

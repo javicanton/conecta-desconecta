@@ -1,20 +1,92 @@
 ---
-import { getCollection } from 'astro:content';
+import Buscador from '../components/Buscador.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import { contar, getRecursos, mapaTipos, ultimos } from '../lib/catalogo';
+import { t } from '../i18n';
+import { url, urlCatalogo } from '../lib/rutas';
+import Base from '../layouts/Base.astro';
 
-const recursos = await getCollection('recursos');
-for (const recurso of recursos) {
-  if (recurso.id !== recurso.data.id) {
-    throw new Error(`El id de «${recurso.data.id}» no coincide con el nombre del archivo.`);
-  }
-}
+const lista = await getRecursos();
+const tipos = mapaTipos();
+const recientes = ultimos(lista);
+const recorridos = [
+  {
+    titulo: t('inicio.antesTitulo'),
+    texto: t('inicio.antesTexto'),
+    href: urlCatalogo({ tema: 'retrasar-movil', publico: 'familias' }),
+    criterios: { tipo: [], publico: ['familias'], edad: [], tema: ['retrasar-movil'], idioma: [], evidencia: [], q: '' },
+  },
+  {
+    titulo: t('inicio.yaTitulo'),
+    texto: t('inicio.yaTexto'),
+    href: urlCatalogo({ tema: ['limites-crianza', 'uso-problematico', 'redes-sociales'] }),
+    criterios: {
+      tipo: [],
+      publico: [],
+      edad: [],
+      tema: ['limites-crianza', 'uso-problematico', 'redes-sociales'],
+      idioma: [],
+      evidencia: [],
+      q: '',
+    },
+  },
+  {
+    titulo: t('inicio.claustroTitulo'),
+    texto: t('inicio.claustroTexto'),
+    href: urlCatalogo({ publico: 'docentes', tema: 'pantallas-aula' }),
+    criterios: { tipo: [], publico: ['docentes'], edad: [], tema: ['pantallas-aula'], idioma: [], evidencia: [], q: '' },
+  },
+];
 ---
 
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <title>Conecta · Desconecta</title>
-  </head>
-  <body>
-    <p>{recursos.length} recursos</p>
-  </body>
-</html>
+<Base titulo={t('meta.nombre')} descripcion={t('meta.descripcion')} ruta="">
+  <div class="envoltorio">
+    <section class="hero">
+      <p class="kicker">{t('meta.lema')}</p>
+      <h1>
+        <span class="tinta-on">Conecta</span>
+        <span aria-hidden="true"> · </span>
+        <span class="tinta-off">Desconecta</span>
+      </h1>
+      <p class="manifiesto">{t('inicio.manifiesto')}</p>
+      <Buscador />
+    </section>
+
+    <section class="seccion" aria-labelledby="recorridos">
+      <h2 id="recorridos">{t('inicio.recorridos')}</h2>
+      <div class="recorridos">
+        {
+          recorridos.map((recorrido) => (
+            <a class="recorrido" href={recorrido.href}>
+              <strong>{recorrido.titulo}</strong>
+              <span>{recorrido.texto}</span>
+              <em>{t('catalogo.resultados', { n: contar(lista, recorrido.criterios) })}</em>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="por-tipo">
+      <h2 id="por-tipo">{t('inicio.porTipo')}</h2>
+      <div class="contadores">
+        {
+          Object.entries(tipos).map(([tipo, etiqueta]) => (
+            <a class="contador" href={urlCatalogo({ tipo })}>
+              <b>{contar(lista, { tipo: [tipo], publico: [], edad: [], tema: [], idioma: [], evidencia: [], q: '' })}</b>
+              <span>{etiqueta}</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="ultimos">
+      <h2 id="ultimos">{t('inicio.ultimos')}</h2>
+      <div class="rejilla">
+        {recientes.map((entrada) => <Tarjeta entrada={entrada} nivel="h3" />)}
+      </div>
+      <p><a href={url('recursos/')}>{t('inicio.verTodos')}</a></p>
+    </section>
+  </div>
+</Base>

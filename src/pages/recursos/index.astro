@@ -1,0 +1,21 @@
+---
+import Tarjeta from '../../components/Tarjeta.astro';
+import { getRecursos } from '../../lib/catalogo';
+import { t } from '../../i18n';
+import Base from '../../layouts/Base.astro';
+
+const lista = await getRecursos();
+---
+
+<Base titulo={t('catalogo.titulo')} descripcion={t('catalogo.intro')} ruta="recursos/">
+  <div class="envoltorio">
+    <header class="hero">
+      <h1>{t('catalogo.titulo')}</h1>
+      <p>{t('catalogo.intro')}</p>
+      <p class="contador-resultados">{t('catalogo.resultados', { n: lista.length })}</p>
+    </header>
+    <div class="rejilla" id="rejilla">
+      {lista.map((entrada) => <Tarjeta entrada={entrada} />)}
+    </div>
+  </div>
+</Base>

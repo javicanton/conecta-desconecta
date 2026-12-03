@@ -1,0 +1,19 @@
+---
+import Buscador from '../components/Buscador.astro';
+import { t } from '../i18n';
+import { url } from '../lib/rutas';
+import Base from '../layouts/Base.astro';
+---
+
+<Base titulo={t('error.titulo')} descripcion={t('error.texto')} ruta="404/" indexar={false}>
+  <div class="envoltorio hero">
+    <h1>{t('error.titulo')}</h1>
+    <p>{t('error.texto')}</p>
+    <Buscador identificado="q-404" />
+    <p>
+      <a href={url('')}>{t('error.inicio')}</a>
+      ·
+      <a href={url('recursos/')}>{t('error.catalogo')}</a>
+    </p>
+  </div>
+</Base>

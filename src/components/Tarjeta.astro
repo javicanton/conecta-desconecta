@@ -1,0 +1,87 @@
+---
+import { mapaTemas, mapaTipos, type RecursoOrdenado } from '../lib/catalogo';
+import { franjasDe } from '../lib/edad';
+import { t } from '../i18n';
+import { url, urlCatalogo, urlPortada } from '../lib/rutas';
+import { normalizar } from '../lib/texto';
+import IconoTipo from './IconoTipo.astro';
+
+interface Props {
+  entrada: RecursoOrdenado;
+  nivel?: 'h2' | 'h3';
+}
+const { entrada, nivel = 'h2' } = Astro.props;
+const { recurso, orden } = entrada;
+const { data } = recurso;
+const temas = mapaTemas();
+const tipos = mapaTipos();
+const Titulo = nivel;
+const franjas = franjasDe(data.edad_min);
+const etiquetasTema = data.temas.map((tema) => temas[tema] ?? tema);
+const texto = normalizar(
+  [data.titulo, data.autoria.join(' '), data.resumen, etiquetasTema.join(' ')].join(' '),
+);
+const temasVisibles = data.temas.slice(0, 3);
+const temasRestantes = data.temas.length - temasVisibles.length;
+const edad =
+  data.edad_min === null ? t('edad.adultos') : t('edad.desde', { edad: data.edad_min });
+---
+
+<article
+  class="tarjeta"
+  id={`recurso-${data.id}`}
+  data-id={data.id}
+  data-tipo={data.tipo}
+  data-publico={data.publico.join(' ')}
+  data-edad={franjas.join(' ')}
+  data-temas={data.temas.join(' ')}
+  data-idioma={data.idioma}
+  data-evidencia={data.nivel_evidencia ?? ''}
+  data-orden={orden}
+  data-anio={data.anio ?? ''}
+  data-alta={data.fecha_alta}
+  data-titulo={data.titulo}
+  data-busca={texto}
+>
+  <div class="tarjeta-cabecera">
+    <span class="portada" data-tipo={data.tipo}>
+      {
+        data.isbn && (
+          <img
+            class="portada-img"
+            src={urlPortada(data.isbn)}
+            alt=""
+            width="68"
+            height="102"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.remove()"
+          />
+        )
+      }
+      <IconoTipo tipo={data.tipo} grande />
+    </span>
+    <div>
+      <p class="tarjeta-tipo">{tipos[data.tipo] ?? data.tipo}</p>
+      <Titulo class="tarjeta-titulo">
+        <a href={url(`recursos/${data.id}/`)}>{data.titulo}</a>
+      </Titulo>
+      {data.autoria.length > 0 && <p class="tarjeta-autoria">{data.autoria.join(', ')}</p>}
+      {data.anio !== null && <p class="tarjeta-anio">{data.anio}</p>}
+    </div>
+  </div>
+  <ul class="chips">
+    <li>
+      <a href={urlCatalogo({ edad: franjas[0] ?? 'adultos' })}>{edad}</a>
+    </li>
+    {
+      temasVisibles.map((tema) => (
+        <li>
+          <a href={urlCatalogo({ tema })}>{temas[tema] ?? tema}</a>
+        </li>
+      ))
+    }
+    {temasRestantes > 0 && <li class="chip-resto">+{temasRestantes}</li>}
+  </ul>
+</article>

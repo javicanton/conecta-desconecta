@@ -1,0 +1,73 @@
+---
+import '@fontsource/atkinson-hyperlegible/latin-400.css';
+import '@fontsource/atkinson-hyperlegible/latin-700.css';
+import '@fontsource/source-serif-4/latin-400-italic.css';
+import '@fontsource/source-serif-4/latin-400.css';
+import '@fontsource/source-serif-4/latin-600.css';
+import { t } from '../i18n';
+import { absoluta } from '../lib/rutas';
+import { jsonSeguro } from '../lib/schema';
+import Cabecera from '../components/Cabecera.astro';
+import Pie from '../components/Pie.astro';
+import '../styles/global.css';
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+  ruta: string;
+  tipoOg?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | null;
+  indexar?: boolean;
+}
+
+const {
+  titulo,
+  descripcion,
+  ruta,
+  tipoOg = 'website',
+  jsonLd = null,
+  indexar = true,
+} = Astro.props;
+
+const canonica = absoluta(ruta);
+const esInicio = ruta === '' || ruta === '/';
+const tituloDocumento = esInicio ? t('meta.nombre') : `${titulo} · ${t('meta.nombre')}`;
+const descripcionCorta = descripcion.length > 220 ? `${descripcion.slice(0, 217)}…` : descripcion;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloDocumento}</title>
+    <meta name="description" content={descripcionCorta} />
+    <link rel="canonical" href={canonica} />
+    <meta property="og:title" content={tituloDocumento} />
+    <meta property="og:description" content={descripcionCorta} />
+    <meta property="og:type" content={tipoOg} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={tituloDocumento} />
+    <meta name="twitter:description" content={descripcionCorta} />
+    <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)" />
+    <meta name="generator" content={Astro.generator} />
+    {jsonLd && <script type="application/ld+json" set:html={jsonSeguro(jsonLd)} />}
+  </head>
+  <body data-base={import.meta.env.BASE_URL}>
+    <a class="saltar" href="#contenido">{t('nav.saltar')}</a>
+    <Cabecera />
+    <main
+      id="contenido"
+      {...indexar ? { 'data-pagefind-body': true } : { 'data-pagefind-ignore': 'all' }}
+    >
+      <slot />
+    </main>
+    <Pie />
+    <script>
+      import '../scripts/interaccion.ts';
+    </script>
+  </body>
+</html>

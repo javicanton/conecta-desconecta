@@ -1,0 +1,37 @@
+---
+import { t } from '../i18n';
+import { REPOSITORIO, url, urlProponer } from '../lib/rutas';
+import Base from '../layouts/Base.astro';
+---
+
+<Base titulo={t('sobre.titulo')} descripcion={t('sobre.que')} ruta="sobre/">
+  <div class="envoltorio ficha">
+    <h1>{t('sobre.titulo')}</h1>
+
+    <h2>{t('sobre.queTitulo')}</h2>
+    <p>{t('sobre.que')}</p>
+
+    <h2>{t('sobre.quienTitulo')}</h2>
+    <p>{t('sobre.quien')}</p>
+
+    <h2>{t('sobre.graciasTitulo')}</h2>
+    <p>{t('sobre.gracias')}</p>
+
+    <h2>{t('sobre.criteriosTitulo')}</h2>
+    <p>{t('sobre.criterios')}</p>
+    <p><a href={`${REPOSITORIO}/blob/main/CONTRIBUTING.md`}>{t('proponer.criterios')}</a></p>
+
+    <h2>{t('sobre.licenciasTitulo')}</h2>
+    <p>{t('sobre.licencias')}</p>
+
+    <h2>{t('sobre.privacidadTitulo')}</h2>
+    <p>{t('sobre.privacidad')}</p>
+
+    <h2>{t('sobre.contribuirTitulo')}</h2>
+    <p>{t('sobre.contribuir')}</p>
+    <p>
+      <a class="boton" href={urlProponer()}>{t('proponer.boton')}</a>
+    </p>
+    <p><a href={url('proponer/')}>{t('nav.proponer')}</a></p>
+  </div>
+</Base>

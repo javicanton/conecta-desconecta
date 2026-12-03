@@ -1,0 +1,193 @@
+---
+import IconoTipo from '../../components/IconoTipo.astro';
+import { esEvidencia, getRecursos, mapaTemas, mapaTipos } from '../../lib/catalogo';
+import { franjasDe } from '../../lib/edad';
+import { t } from '../../i18n';
+import { absoluta, url, urlCatalogo, urlCorregir, urlRebeca, urlWorldcat } from '../../lib/rutas';
+import { datosEstructurados } from '../../lib/schema';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const lista = await getRecursos();
+  return lista.map((entrada) => ({
+    params: { id: entrada.recurso.id },
+    props: { entrada },
+  }));
+}
+
+const { entrada } = Astro.props;
+const { recurso } = entrada;
+const { data } = recurso;
+const temas = mapaTemas();
+const tipos = mapaTipos();
+const ruta = `recursos/${data.id}/`;
+const canonica = absoluta(ruta);
+const consultaBiblioteca = data.isbn || data.titulo;
+const nivel = data.nivel_evidencia;
+const contactoEsCorreo = Boolean(data.contacto?.includes('@'));
+const franjaPrincipal = franjasDe(data.edad_min)[0] ?? 'adultos';
+---
+
+<Base
+  titulo={data.titulo}
+  descripcion={data.resumen}
+  ruta={ruta}
+  tipoOg="article"
+  jsonLd={datosEstructurados(recurso, canonica)}
+>
+  <article class="envoltorio ficha">
+    <p><a href={url('recursos/')}>{t('ficha.volver')}</a></p>
+    <p class="ficha-tipo">
+      <IconoTipo tipo={data.tipo} />
+      <a href={urlCatalogo({ tipo: data.tipo })}>{tipos[data.tipo] ?? data.tipo}</a>
+    </p>
+    <h1>{data.titulo}</h1>
+    {
+      data.autoria.length > 0 && (
+        <p>
+          <span class="sr-only">{t('ficha.autoria')}: </span>
+          {data.autoria.join(', ')}
+          {data.anio !== null && <span> · {data.anio}</span>}
+        </p>
+      )
+    }
+    {data.autoria.length === 0 && data.anio !== null && <p>{data.anio}</p>}
+
+    <ul class="chips">
+      <li>
+        {
+          data.edad_min === null ? (
+            <span class="chip">{t('ficha.edadAdulta')}</span>
+          ) : (
+            <a href={urlCatalogo({ edad: franjaPrincipal })}>
+              {t('edad.desde', { edad: data.edad_min })}
+            </a>
+          )
+        }
+      </li>
+      {
+        data.publico.map((publico) => (
+          <li>
+            <a href={urlCatalogo({ publico })}>{t(`publico.${publico}`)}</a>
+          </li>
+        ))
+      }
+      <li>
+        <a href={urlCatalogo({ idioma: data.idioma })}>{t(`idioma.${data.idioma}`)}</a>
+      </li>
+      {
+        data.temas.map((tema) => (
+          <li>
+            <a href={urlCatalogo({ tema })}>{temas[tema] ?? tema}</a>
+          </li>
+        ))
+      }
+    </ul>
+
+    {
+      esEvidencia(data.tipo) && (data.hallazgo || data.referencia || data.doi || nivel) && (
+        <section class="hallazgo" aria-label={t('ficha.hallazgo')}>
+          {data.hallazgo && (
+            <>
+              <h2>{t('ficha.hallazgo')}</h2>
+              <p>{data.hallazgo}</p>
+            </>
+          )}
+          {data.referencia && (
+            <p>
+              <strong>{t('ficha.referencia')}. </strong>
+              {data.referencia}
+            </p>
+          )}
+          {data.doi && (
+            <p>
+              <strong>{t('ficha.doi')}. </strong>
+              <a href={`https://doi.org/${data.doi}`} target="_blank" rel="noopener noreferrer">{data.doi}</a>
+            </p>
+          )}
+          {nivel && (
+            <span class="insignia">
+              <button type="button" aria-describedby={`ayuda-${data.id}`}>
+                {t(`niveles.${nivel}.nombre`)}
+              </button>
+              <span id={`ayuda-${data.id}`} class="insignia-ayuda" role="tooltip">
+                {t(`niveles.${nivel}.ayuda`)}
+              </span>
+            </span>
+          )}
+        </section>
+      )
+    }
+
+    <p>{data.resumen}</p>
+
+    {
+      data.formato && (
+        <p>
+          <strong>{t('ficha.formato')}. </strong>
+          {data.formato}
+          {data.plataforma ? ` · ${data.plataforma}` : ''}
+        </p>
+      )
+    }
+    {
+      data.ambito && (
+        <p>
+          <strong>{t('ficha.ambito')}. </strong>
+          {data.ambito}
+        </p>
+      )
+    }
+    {
+      data.contacto && (
+        <p>
+          <strong>{t('ficha.contacto')}. </strong>
+          {contactoEsCorreo ? <a href={`mailto:${data.contacto}`}>{data.contacto}</a> : data.contacto}
+        </p>
+      )
+    }
+
+    <div class="acciones">
+      {
+        data.enlace && (
+          <a class="boton" href={data.enlace} target="_blank" rel="noopener noreferrer">
+            {t('ficha.enlace')}
+          </a>
+        )
+      }
+      {
+        data.tipo === 'libro' && (
+          <a
+            class="boton"
+            href={urlRebeca(consultaBiblioteca)}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t('ficha.bibliotecas')}
+          </a>
+        )
+      }
+      {
+        data.tipo === 'libro' && (
+          <a class="boton boton-secundario" href={urlWorldcat(data.titulo, data.isbn)} target="_blank" rel="noopener noreferrer">
+            {t('ficha.worldcat')}
+          </a>
+        )
+      }
+      <button
+        type="button"
+        class="boton boton-secundario"
+        data-compartir
+        data-enlace={canonica}
+        data-titulo={data.titulo}
+      >
+        {t('ficha.compartir')}
+      </button>
+      <a class="boton boton-secundario" href={urlCorregir(data.id)}>{t('ficha.corregir')}</a>
+    </div>
+    <p class="aviso" data-aviso aria-live="polite"></p>
+    {!data.enlace && <p>{t('ficha.sinEnlace')}</p>}
+
+    {data.fuente === 'guia-altxa-burua' && <p class="atribucion">{t('ficha.atribucion')}</p>}
+  </article>
+</Base>

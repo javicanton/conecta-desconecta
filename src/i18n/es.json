@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "nombre": "Conecta · Desconecta",
+    "lema": "Recursos para crecer (y vivir) con menos pantallas.",
+    "descripcion": "Libros, estudios, guías y herramientas para retrasar el smartphone y vivir con más criterio delante de las pantallas."
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "recursos": "Recursos",
+    "evidencia": "Evidencia",
+    "seleccion": "Mi selección",
+    "sobre": "Sobre",
+    "proponer": "Proponer",
+    "saltar": "Saltar al contenido",
+    "menu": "Menú"
+  },
+  "inicio": {
+    "manifiesto": "Las pantallas no son el problema ni la solución. Hay estudios que encuentran asociaciones con el sueño, la atención o el ánimo, y otros que piden no convertir una correlación en una causa. Aquí hay libros, investigaciones, guías y herramientas para decidir, con más calma, cuándo conectar y cuándo no.",
+    "recorridos": "Tres recorridos",
+    "antesTitulo": "Antes del primer móvil",
+    "antesTexto": "Para familias que todavía pueden decidir cuándo llega el smartphone.",
+    "yaTitulo": "Si ya tiene móvil",
+    "yaTexto": "Límites, uso problemático y redes sociales, cuando el teléfono ya está en casa.",
+    "claustroTitulo": "Para el claustro",
+    "claustroTexto": "Material para docentes sobre las pantallas en el aula.",
+    "porTipo": "Qué hay en el catálogo",
+    "ultimos": "Últimos recursos añadidos",
+    "verTodos": "Ver el catálogo completo"
+  },
+  "buscar": {
+    "etiqueta": "Buscar recursos",
+    "placeholder": "Buscar libros, estudios, guías…",
+    "boton": "Buscar",
+    "placeholderVacio": "Ningún resultado para [SEARCH_TERM]",
+    "muchos": "[COUNT] resultados para [SEARCH_TERM]",
+    "uno": "[COUNT] resultado para [SEARCH_TERM]",
+    "limpiar": "Borrar la búsqueda",
+    "mas": "Ver más resultados",
+    "buscando": "Buscando [SEARCH_TERM]…"
+  },
+  "catalogo": {
+    "titulo": "Catálogo",
+    "intro": "Los filtros se combinan: dentro de una misma faceta vale cualquiera de las opciones marcadas; entre facetas, tienen que cumplirse todas. La dirección se puede compartir.",
+    "filtros": "Filtros",
+    "limpiar": "Limpiar filtros",
+    "resultados": "{n} recursos",
+    "unResultado": "1 recurso",
+    "vacio": "Ningún recurso coincide con estos filtros.",
+    "ordenar": "Ordenar",
+    "relevancia": "Relevancia",
+    "tituloAz": "Título A-Z",
+    "recientes": "Más recientes",
+    "sinJs": "Sin JavaScript se muestra el catálogo entero. Con JavaScript, los filtros de la dirección se aplican al momento.",
+    "buscar": "Texto"
+  },
+  "facetas": {
+    "tipo": "Tipo",
+    "publico": "Para quién",
+    "edad": "Edad",
+    "tema": "Tema",
+    "idioma": "Idioma",
+    "evidencia": "Nivel de evidencia"
+  },
+  "publico": {
+    "familias": "Familias",
+    "docentes": "Docentes",
+    "infancia": "Infancia",
+    "adolescencia": "Adolescencia",
+    "profesionales": "Profesionales",
+    "adultos": "Adultos"
+  },
+  "idioma": {
+    "es": "Castellano",
+    "eu": "Euskera",
+    "en": "Inglés",
+    "ca": "Catalán",
+    "gl": "Gallego",
+    "bilingue": "Bilingüe"
+  },
+  "edad": {
+    "desde": "Desde los {edad} años",
+    "adultos": "Adultos",
+    "0-3": "0 a 3 años",
+    "3-6": "3 a 6 años",
+    "6-9": "6 a 9 años",
+    "9-12": "9 a 12 años",
+    "12-16": "12 a 16 años",
+    "16+": "16 años o más"
+  },
+  "ficha": {
+    "volver": "Volver al catálogo",
+    "autoria": "Autoría",
+    "anio": "Año",
+    "enlace": "Abrir el recurso",
+    "sinEnlace": "Esta ficha todavía no tiene enlace externo.",
+    "bibliotecas": "Buscar en bibliotecas",
+    "rebeca": "Buscar el título en REBECA",
+    "worldcat": "Buscar en WorldCat",
+    "seleccionar": "Añadir a mi selección",
+    "quitar": "Quitar de mi selección",
+    "compartir": "Compartir",
+    "enlaceCopiado": "Enlace copiado.",
+    "corregir": "Proponer una corrección",
+    "hallazgo": "Hallazgo",
+    "referencia": "Referencia",
+    "doi": "DOI",
+    "formato": "Formato",
+    "plataforma": "Plataforma",
+    "ambito": "Ámbito",
+    "contacto": "Contacto",
+    "atribucion": "Recurso incluido en la guía Tecnología y salud mental de Altxa Burua y la Biblioteca Ignacio Aldecoa.",
+    "edadAdulta": "Recurso para personas adultas."
+  },
+  "evidencia": {
+    "titulo": "Cómo leer la evidencia",
+    "intro": "Un estudio no es una sentencia. Esta página explica cómo está ordenado el catálogo y lista los estudios y los informes según el tipo de trabajo que son.",
+    "correlacionTitulo": "Correlación y causalidad",
+    "correlacion": "Que dos cosas ocurran a la vez no demuestra que una cause la otra. Un estudio puede encontrar que quienes pasan más tiempo ante una pantalla duermen peor y, aun así, no saber si la pantalla quita sueño, si quien duerme mal usa más la pantalla, o si hay una tercera causa. Por eso cada estudio indica su nivel de evidencia.",
+    "tiposTitulo": "Tipos de estudio",
+    "tipos": "Una revisión sistemática reúne y valora lo que ya se ha investigado, con un método explícito. Un estudio experimental compara grupos tras una intervención y se acerca más a la causa. Uno longitudinal sigue a las mismas personas a lo largo del tiempo. Uno transversal observa un momento concreto y, en general, muestra asociación, no causa. Un consenso de expertos ordena la evidencia disponible en una recomendación. Una opinión argumentada es una voz informada, no un resultado de investigación.",
+    "criticasTitulo": "Por qué hay voces críticas",
+    "criticas": "También hay trabajos que discuten el tamaño de esos efectos o la solidez de los métodos. Están en el catálogo, con el tema Debate científico, para que la decisión no se apoye solo en una parte de la conversación.",
+    "criticasVacio": "Todavía no hay fichas marcadas con el tema Debate científico.",
+    "listaTitulo": "Estudios e informes",
+    "sinNivel": "Sin nivel indicado",
+    "verFicha": "Ver la ficha"
+  },
+  "niveles": {
+    "revision-sistematica": {
+      "nombre": "Revisión sistemática",
+      "ayuda": "Reúne y valora los estudios existentes con un método explícito."
+    },
+    "experimental": {
+      "nombre": "Experimental",
+      "ayuda": "Hay una intervención y un grupo de comparación. Se acerca más a la causa."
+    },
+    "longitudinal": {
+      "nombre": "Longitudinal",
+      "ayuda": "Sigue a las mismas personas a lo largo del tiempo."
+    },
+    "transversal": {
+      "nombre": "Transversal",
+      "ayuda": "Observa a un grupo en un momento dado. Muestra asociación, no causa."
+    },
+    "consenso-expertos": {
+      "nombre": "Consenso de expertos",
+      "ayuda": "Acuerdo de especialistas a partir de la evidencia disponible."
+    },
+    "opinion": {
+      "nombre": "Opinión argumentada",
+      "ayuda": "Ensayo o postura razonada, sin un diseño de investigación."
+    }
+  },
+  "seleccion": {
+    "titulo": "Mi selección",
+    "intro": "Los recursos que marques se guardan en este navegador. Sirve para preparar una guía de biblioteca, de AMPA o de claustro.",
+    "vacia": "Todavía no has marcado ningún recurso. En el catálogo, usa «Añadir a mi selección».",
+    "compartida": "Alguien ha compartido esta lista. Puedes guardarla en este navegador.",
+    "guardar": "Guardar en mi selección",
+    "guardada": "Lista guardada en este navegador.",
+    "copiar": "Copiar enlace de la lista",
+    "copiada": "Enlace de la lista copiado.",
+    "imprimir": "Imprimir",
+    "tituloGuia": "Guía de recursos",
+    "tituloEditable": "Título de la guía. Se puede editar antes de imprimir.",
+    "fecha": "Fecha",
+    "qr": "Código QR del sitio",
+    "avisoAlmacen": "No se ha podido guardar la selección en este navegador.",
+    "quitar": "Quitar"
+  },
+  "sobre": {
+    "titulo": "Sobre el proyecto",
+    "queTitulo": "Qué es",
+    "que": "Conecta · Desconecta reúne recursos para familias, docentes y profesionales que quieren retrasar el smartphone y el acceso libre a internet en la infancia y la adolescencia, y también para vivir con más criterio delante de las pantallas. La idea es desconectar online para conectar offline. Más adelante habrá una sección de desconexión digital para personas adultas.",
+    "quienTitulo": "Quién lo hace",
+    "quien": "Lo mantiene Javier Cantón-Correa.",
+    "graciasTitulo": "De dónde sale",
+    "gracias": "La base inicial procede de la guía «Tecnología y salud mental» de Altxa Burua y la Biblioteca Municipal Ignacio Aldecoa. Sin ese trabajo de selección y de lectura, este catálogo no existiría. Cada ficha que viene de la guía lo dice en el pie.",
+    "criteriosTitulo": "Criterios de inclusión",
+    "criterios": "Entra un recurso en castellano, o con edición en castellano, salvo los estudios. El resumen se redacta con palabras propias: no se copia la sinopsis editorial. Los estudios llevan referencia completa y DOI cuando existen. No tienen cabida los materiales con un fin comercial encubierto. El detalle está en la guía de contribución.",
+    "licenciasTitulo": "Licencias",
+    "licencias": "El código se publica bajo la licencia MIT. Los textos de las fichas y de las páginas, bajo Creative Commons Atribución-CompartirIgual 4.0: se pueden copiar y adaptar si se cita la autoría y se comparte con la misma licencia.",
+    "privacidadTitulo": "Privacidad",
+    "privacidad": "Este sitio no usa cookies ni analítica de terceros. La selección de recursos se guarda solo en tu navegador. Si más adelante se midiera el uso, sería con GoatCounter o Plausible, y se anunciaría en esta página.",
+    "contribuirTitulo": "Cómo contribuir",
+    "contribuir": "Se puede proponer un recurso o una corrección. Nada se publica solo: una persona mantenedora revisa la propuesta y el cambio entra en un pull request, que hay que fusionar para que aparezca en el sitio."
+  },
+  "proponer": {
+    "titulo": "Proponer un recurso",
+    "texto": "Si echas de menos un libro, un estudio o una guía, abre una propuesta. Explica con tus palabras por qué lo recomiendas: ese texto, una vez revisado, puede ser el resumen de la ficha. No copies la sinopsis de la editorial. Los estudios necesitan referencia y DOI.",
+    "boton": "Abrir la propuesta en GitHub",
+    "criterios": "Leer los criterios de inclusión"
+  },
+  "error": {
+    "titulo": "Página no encontrada",
+    "texto": "Esa dirección no corresponde a ninguna ficha ni a ninguna página. Prueba a buscar en el catálogo.",
+    "inicio": "Volver al inicio",
+    "catalogo": "Ir al catálogo"
+  },
+  "pie": {
+    "credito": "La selección inicial procede de la guía Tecnología y salud mental, de Altxa Burua y la Biblioteca Municipal Ignacio Aldecoa.",
+    "autor": "Un proyecto de Javier Cantón-Correa.",
+    "licencia": "Textos bajo CC BY-SA 4.0. Código bajo MIT."
+  }
+}

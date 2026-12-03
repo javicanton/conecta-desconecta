@@ -1,0 +1,85 @@
+---
+import { esEvidencia, getRecursos, NIVELES } from '../lib/catalogo';
+import { t } from '../i18n';
+import { url } from '../lib/rutas';
+import Base from '../layouts/Base.astro';
+
+const lista = await getRecursos();
+const estudios = lista.filter((entrada) => esEvidencia(entrada.recurso.data.tipo));
+const criticos = lista.filter((entrada) => entrada.recurso.data.temas.includes('debate'));
+const grupos = NIVELES.map((nivel) => ({
+  nivel,
+  entradas: estudios
+    .filter((entrada) => entrada.recurso.data.nivel_evidencia === nivel)
+    .sort((a, b) => (b.recurso.data.anio ?? 0) - (a.recurso.data.anio ?? 0)),
+})).filter((grupo) => grupo.entradas.length > 0);
+const sinNivel = estudios.filter((entrada) => !entrada.recurso.data.nivel_evidencia);
+---
+
+<Base titulo={t('evidencia.titulo')} descripcion={t('evidencia.intro')} ruta="evidencia/">
+  <div class="envoltorio ficha">
+    <h1>{t('evidencia.titulo')}</h1>
+    <p>{t('evidencia.intro')}</p>
+
+    <h2>{t('evidencia.correlacionTitulo')}</h2>
+    <p>{t('evidencia.correlacion')}</p>
+
+    <h2>{t('evidencia.tiposTitulo')}</h2>
+    <p>{t('evidencia.tipos')}</p>
+
+    <h2>{t('evidencia.criticasTitulo')}</h2>
+    <p>{t('evidencia.criticas')}</p>
+    {
+      criticos.length === 0 ? (
+        <p>{t('evidencia.criticasVacio')}</p>
+      ) : (
+        <ul>
+          {criticos.map(({ recurso }) => (
+            <li>
+              <a href={url(`recursos/${recurso.id}/`)}>{recurso.data.titulo}</a>
+              {recurso.data.anio !== null && ` (${recurso.data.anio})`}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <h2>{t('evidencia.listaTitulo')}</h2>
+    {
+      grupos.map((grupo) => (
+        <section class="grupo-nivel" aria-labelledby={`nivel-${grupo.nivel}`}>
+          <h3 id={`nivel-${grupo.nivel}`}>{t(`niveles.${grupo.nivel}.nombre`)}</h3>
+          <p>{t(`niveles.${grupo.nivel}.ayuda`)}</p>
+          <div class="lista-evidencia">
+            {grupo.entradas.map(({ recurso }) => (
+              <article class="entrada-evidencia">
+                <h4>
+                  <a href={url(`recursos/${recurso.id}/`)}>{recurso.data.titulo}</a>
+                </h4>
+                <p>
+                  {recurso.data.autoria.join(', ')}
+                  {recurso.data.anio !== null && ` · ${recurso.data.anio}`}
+                </p>
+                {recurso.data.hallazgo && <p>{recurso.data.hallazgo}</p>}
+              </article>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+    {
+      sinNivel.length > 0 && (
+        <section class="grupo-nivel">
+          <h3>{t('evidencia.sinNivel')}</h3>
+          <ul>
+            {sinNivel.map(({ recurso }) => (
+              <li>
+                <a href={url(`recursos/${recurso.id}/`)}>{recurso.data.titulo}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</Base>

@@ -1,0 +1,29 @@
+---
+import { t } from '../i18n';
+import { url } from '../lib/rutas';
+
+interface Props {
+  valor?: string;
+  identificado?: string;
+}
+const { valor = '', identificado = 'q' } = Astro.props;
+---
+
+<form class="buscador" id="buscador" action={url('recursos/')} method="get" role="search">
+  <label class="sr-only" for={identificado}>{t('buscar.etiqueta')}</label>
+  <input
+    id={identificado}
+    name="q"
+    type="search"
+    value={valor}
+    placeholder={t('buscar.placeholder')}
+    autocomplete="off"
+    enterkeyhint="search"
+  />
+  <button type="submit">{t('buscar.boton')}</button>
+</form>
+
+<script>
+  import { prepararPagefind } from '../scripts/busqueda';
+  prepararPagefind();
+</script>
