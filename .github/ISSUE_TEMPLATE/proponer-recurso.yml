@@ -44,6 +44,11 @@ body:
     attributes:
       label: Enlace
       description: Dirección de la ficha oficial, el artículo o la organización. Vacío si todavía no la tienes.
+  - type: input
+    id: imagen
+    attributes:
+      label: Imagen
+      description: Opcional. URL de la portada o de la imagen que publica el propio recurso. Si se deja vacía, el sitio intenta tomarla de la página del enlace.
   - type: dropdown
     id: idioma
     attributes:

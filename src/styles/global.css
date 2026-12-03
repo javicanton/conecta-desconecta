@@ -459,6 +459,21 @@ button.boton {
   object-fit: cover;
 }
 
+.ficha-imagen {
+  margin: 1.1rem 0 1.4rem;
+  max-width: 36rem;
+}
+
+.ficha-imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 20rem;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  background: var(--line);
+}
+
 .tarjeta-tipo,
 .tarjeta-anio,
 .ficha-tipo {
@@ -794,52 +809,104 @@ button.boton {
   line-height: 1;
 }
 
-.interruptor {
-  width: 188px;
-  height: auto;
-  aspect-ratio: 188 / 48;
+.simbolo {
+  width: 1.45rem;
+  height: 1.45rem;
   display: block;
-  overflow: visible;
   flex: none;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .simbolo-on {
-  fill: none;
   stroke: var(--accent);
   color: var(--accent);
-}
-
-.pista {
-  fill: var(--line);
-}
-
-.mando {
-  fill: var(--off);
-  transform: translateX(56px);
-  transition: transform 280ms ease, fill 280ms ease;
 }
 
 .simbolo-off {
   stroke: var(--off);
 }
 
+.simbolo-off path:last-child {
+  stroke-width: 2.2;
+}
+
+.leyenda-interruptor {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  flex: none;
+}
+
+.leyenda {
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.leyenda-on {
+  color: var(--muted);
+}
+
+.leyenda-off {
+  color: var(--off);
+}
+
+.interruptor {
+  position: relative;
+  width: 2.7rem;
+  height: 1.45rem;
+  border-radius: 999px;
+  background: var(--line);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--off) 28%, transparent);
+  flex: none;
+}
+
+.mando {
+  position: absolute;
+  top: 0.16rem;
+  left: 0.16rem;
+  width: 1.12rem;
+  height: 1.12rem;
+  border-radius: 999px;
+  background: var(--off);
+  transform: translateX(1.25rem);
+  transition: transform 280ms ease, background-color 280ms ease;
+}
+
 .marca:hover .mando,
-.marca:focus-visible .mando {
+.marca:focus-visible .mando,
+.mando-on {
   transform: translateX(0);
-  fill: var(--accent);
+  background: var(--accent);
+}
+
+.marca:hover .leyenda-on,
+.marca:focus-visible .leyenda-on {
+  color: var(--accent);
+}
+
+.marca:hover .leyenda-off,
+.marca:focus-visible .leyenda-off {
+  color: var(--muted);
 }
 
 .logo--mono .simbolo-on,
-.logo--mono .mando,
-.logo--mono .logo-palabra {
-  fill: currentColor;
+.logo--mono .simbolo-off,
+.logo--mono .logo-palabra,
+.logo--mono .leyenda {
   color: currentColor;
+  stroke: currentColor;
 }
 
-.logo--mono .simbolo-off,
-.logo--mono .pista {
-  stroke: currentColor;
-  fill: currentColor;
+.logo--mono .mando,
+.logo--mono .mando-on {
+  background: currentColor;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -877,28 +944,16 @@ button.boton {
     padding: 0.7rem 0 0.8rem;
   }
 
-  .interruptor {
-    width: 132px;
-  }
-
-  .mando {
-    transform: translateX(39.3px);
-  }
-
   .logo-palabra {
     font-size: 1rem;
+  }
+
+  .leyenda {
+    font-size: 0.56rem;
   }
 }
 
 @media (max-width: 420px) {
-  .interruptor {
-    width: 112px;
-  }
-
-  .mando {
-    transform: translateX(33.4px);
-  }
-
   .logo-palabra {
     font-size: 0.92rem;
   }
@@ -951,22 +1006,24 @@ button.boton {
     color: #000;
   }
 
-  .simbolo-on {
+  .simbolo-on,
+  .simbolo-off {
     stroke: #000;
-    fill: none;
     color: #000;
   }
 
-  .simbolo-on circle,
-  .mando {
-    fill: #000;
+  .interruptor {
+    background: #d9d9d9;
+    box-shadow: none;
   }
 
-  .pista {
-    fill: #d9d9d9;
+  .mando,
+  .mando-on {
+    background: #000;
   }
 
-  .simbolo-off {
-    stroke: #000;
+  .leyenda-on,
+  .leyenda-off {
+    color: #000;
   }
 }

@@ -9,22 +9,38 @@ const compacta = variante === 'compacta';
 
 <span class:list={['logo', mono && 'logo--mono', compacta && 'logo--compacta']}>
   {!compacta && <span class="logo-palabra tinta-on">Conecta</span>}
-  <svg class="interruptor" viewBox="0 0 188 48" aria-hidden="true">
-    <g class="simbolo-on" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="11" cy="14" r="3.3" fill="currentColor" stroke="none"></circle>
-      <circle cx="31" cy="14" r="3.3" fill="currentColor" stroke="none"></circle>
-      <path d="M5 34c.7-7.2 3.2-11 7.2-11.4"></path>
-      <path d="M37 34c-.7-7.2-3.2-11-7.2-11.4"></path>
-      <path d="M14.5 24.5c3 2.6 8 2.6 11 0"></path>
-    </g>
-    <rect class="pista" x="48" y="14" width="78" height="20" rx="10"></rect>
-    <circle class="mando" cx="60" cy="24" r="7"></circle>
-    <g class="simbolo-off" fill="none" stroke-width="1.8" stroke-linecap="round">
-      <path d="M146 21a11 11 0 0 1 16-.7"></path>
-      <path d="M149.6 25a6.2 6.2 0 0 1 8.4 0"></path>
-      <path d="M154 29h.2" stroke-width="2.6"></path>
-      <path d="M144 16.5 164 35"></path>
-    </g>
+  {!compacta && (
+  <svg class="simbolo simbolo-on" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M8 2.5v5.2M16 2.5v5.2"></path>
+    <path d="M5.5 7.7h13v3.2a6.5 6.5 0 0 1-13 0V7.7z"></path>
+    <path d="M12 17.4v4"></path>
   </svg>
+  )}
+  {
+    !compacta && (
+      <span class="leyenda-interruptor" aria-hidden="true">
+        <span class="leyenda leyenda-on">on</span>
+        <span class="interruptor">
+          <span class="mando"></span>
+        </span>
+        <span class="leyenda leyenda-off">off</span>
+      </span>
+    )
+  }
+  {
+    compacta && (
+      <span class="interruptor" aria-hidden="true">
+        <span class="mando mando-on"></span>
+      </span>
+    )
+  }
+  {!compacta && (
+  <svg class="simbolo simbolo-off" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6.5 9.2a8 8 0 0 1 11.2-.4"></path>
+    <path d="M9 12.4a4.4 4.4 0 0 1 6 0"></path>
+    <path d="M12 15.6h.2"></path>
+    <path d="M4.5 5.2 19.2 19"></path>
+  </svg>
+  )}
   {!compacta && <span class="logo-palabra tinta-off">Desconecta</span>}
 </span>

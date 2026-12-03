@@ -115,6 +115,11 @@ if (enlace && !/^https?:\/\/\S+$/.test(enlace)) {
 }
 if (!enlace) enlace = '';
 
+let imagen = pedir('Imagen').trim();
+if (imagen && !/^https?:\/\/\S+$/.test(imagen)) {
+  throw new Error('La imagen tiene que ser una URL http(s) o quedarse vacía.');
+}
+
 let doi = pedir('DOI').trim().replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
 const hallazgo = pedir('Hallazgo').trim();
 const contacto = pedir('Nombre o contacto').trim();
@@ -140,6 +145,7 @@ const ficha = {
   temas: temasElegidos,
   resumen,
   enlace,
+  ...(imagen ? { imagen } : {}),
   fuente: 'contribucion',
   verificar: true,
   fecha_alta: new Date().toISOString().slice(0, 10),

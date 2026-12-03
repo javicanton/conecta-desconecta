@@ -3,6 +3,7 @@ import path from 'node:path';
 import { getCollection } from 'astro:content';
 import { load } from 'js-yaml';
 import { franjasDe } from './edad';
+import { prepararImagenes } from './imagen';
 import { coincide, type Criterios, type FichaFiltro } from './filtros';
 import type { Recurso } from './schema';
 import { normalizar } from './texto';
@@ -49,6 +50,14 @@ export async function getRecursos(): Promise<RecursoOrdenado[]> {
       throw new Error(`El id «${recurso.data.id}» no coincide con el nombre del archivo.`);
     }
   }
+  await prepararImagenes(
+    recursos.map((recurso) => ({
+      id: recurso.id,
+      imagen: recurso.data.imagen,
+      isbn: recurso.data.isbn,
+      enlace: recurso.data.enlace,
+    })),
+  );
   const orden = ordenSemilla();
   const indice = new Map(orden.map((id, posicion) => [id, posicion]));
   return recursos

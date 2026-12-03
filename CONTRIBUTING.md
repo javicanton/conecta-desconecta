@@ -8,6 +8,7 @@ Conecta · Desconecta acepta recursos y correcciones. Nada entra en el sitio sol
 - El resumen está redactado con palabras propias. No se copia la sinopsis de la editorial ni el abstract.
 - Los estudios llevan la referencia completa y el DOI cuando existen.
 - No se aceptan materiales con un fin comercial encubierto.
+- La imagen es opcional. Si se incluye, tiene que ser la portada o una imagen publicada con el propio recurso, no un montaje. Si no se indica, el sitio intenta tomarla de la página del enlace.
 
 ## Proponer un recurso
 

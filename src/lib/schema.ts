@@ -6,7 +6,11 @@ export function jsonSeguro(dato: unknown): string {
   return JSON.stringify(dato).replace(/</g, '\\u003c');
 }
 
-export function datosEstructurados(recurso: Recurso, enlaceFicha: string): Record<string, unknown> {
+export function datosEstructurados(
+  recurso: Recurso,
+  enlaceFicha: string,
+  imagen?: string | null,
+): Record<string, unknown> {
   const { data } = recurso;
   const tipoSchema =
     data.tipo === 'libro'
@@ -35,6 +39,7 @@ export function datosEstructurados(recurso: Recurso, enlaceFicha: string): Recor
   }
   if (data.anio !== null) nodo.datePublished = String(data.anio);
   if (data.isbn) nodo.isbn = data.isbn;
+  if (imagen) nodo.image = imagen;
   if (data.editorial) {
     nodo.publisher = { '@type': 'Organization', name: data.editorial };
   }

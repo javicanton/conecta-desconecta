@@ -61,6 +61,7 @@ const recursos = defineCollection({
       editorial: z.string().optional(),
       nivel_evidencia: nivelEvidencia.nullable().optional(),
       enlace: z.union([z.literal(''), z.string().url()]),
+      imagen: z.union([z.literal(''), z.string().url()]).optional(),
       formato: z.string().optional(),
       plataforma: z.string().optional(),
       ambito: z.string().optional(),

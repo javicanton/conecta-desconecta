@@ -2,7 +2,8 @@
 import { mapaTemas, mapaTipos, type RecursoOrdenado } from '../lib/catalogo';
 import { franjasDe } from '../lib/edad';
 import { t } from '../i18n';
-import { url, urlCatalogo, urlPortada } from '../lib/rutas';
+import { imagenVisible } from '../lib/imagen';
+import { url, urlCatalogo } from '../lib/rutas';
 import { normalizar } from '../lib/texto';
 import IconoTipo from './IconoTipo.astro';
 
@@ -25,6 +26,12 @@ const temasVisibles = data.temas.slice(0, 3);
 const temasRestantes = data.temas.length - temasVisibles.length;
 const edad =
   data.edad_min === null ? t('edad.adultos') : t('edad.desde', { edad: data.edad_min });
+const imagen = imagenVisible({
+  id: data.id,
+  enlace: data.enlace,
+  ...(data.imagen ? { imagen: data.imagen } : {}),
+  ...(data.isbn ? { isbn: data.isbn } : {}),
+});
 ---
 
 <article
@@ -46,10 +53,10 @@ const edad =
   <div class="tarjeta-cabecera">
     <span class="portada" data-tipo={data.tipo}>
       {
-        data.isbn && (
+        imagen && (
           <img
             class="portada-img"
-            src={urlPortada(data.isbn)}
+            src={imagen}
             alt=""
             width="68"
             height="102"

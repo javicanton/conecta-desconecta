@@ -3,6 +3,7 @@ import IconoTipo from '../../components/IconoTipo.astro';
 import { esEvidencia, getRecursos, mapaTemas, mapaTipos } from '../../lib/catalogo';
 import { franjasDe } from '../../lib/edad';
 import { t } from '../../i18n';
+import { imagenVisible } from '../../lib/imagen';
 import { absoluta, url, urlCatalogo, urlCorregir, urlRebeca, urlWorldcat } from '../../lib/rutas';
 import { datosEstructurados } from '../../lib/schema';
 import Base from '../../layouts/Base.astro';
@@ -26,6 +27,12 @@ const consultaBiblioteca = data.isbn || data.titulo;
 const nivel = data.nivel_evidencia;
 const contactoEsCorreo = Boolean(data.contacto?.includes('@'));
 const franjaPrincipal = franjasDe(data.edad_min)[0] ?? 'adultos';
+const imagen = imagenVisible({
+  id: data.id,
+  enlace: data.enlace,
+  ...(data.imagen ? { imagen: data.imagen } : {}),
+  ...(data.isbn ? { isbn: data.isbn } : {}),
+});
 ---
 
 <Base
@@ -33,7 +40,8 @@ const franjaPrincipal = franjasDe(data.edad_min)[0] ?? 'adultos';
   descripcion={data.resumen}
   ruta={ruta}
   tipoOg="article"
-  jsonLd={datosEstructurados(recurso, canonica)}
+  jsonLd={datosEstructurados(recurso, canonica, imagen)}
+  imagen={imagen}
 >
   <article class="envoltorio ficha">
     <p><a href={url('recursos/')}>{t('ficha.volver')}</a></p>
@@ -116,6 +124,23 @@ const franjaPrincipal = franjasDe(data.edad_min)[0] ?? 'adultos';
             </span>
           )}
         </section>
+      )
+    }
+
+    {
+      imagen && (
+        <figure class="ficha-imagen">
+          <img
+            src={imagen}
+            alt=""
+            width="640"
+            height="360"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.parentElement?.remove()"
+          />
+        </figure>
       )
     }
 

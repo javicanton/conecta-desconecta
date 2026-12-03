@@ -16,6 +16,7 @@ interface Props {
   tipoOg?: 'website' | 'article';
   jsonLd?: Record<string, unknown> | null;
   indexar?: boolean;
+  imagen?: string | null;
 }
 
 const {
@@ -25,6 +26,7 @@ const {
   tipoOg = 'website',
   jsonLd = null,
   indexar = true,
+  imagen = null,
 } = Astro.props;
 
 const canonica = absoluta(ruta);
@@ -46,7 +48,9 @@ const descripcionCorta = descripcion.length > 220 ? `${descripcion.slice(0, 217)
     <meta property="og:type" content={tipoOg} />
     <meta property="og:url" content={canonica} />
     <meta property="og:locale" content="es_ES" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content={imagen ? 'summary_large_image' : 'summary'} />
+    {imagen && <meta property="og:image" content={imagen} />}
+    {imagen && <meta name="twitter:image" content={imagen} />}
     <meta name="twitter:title" content={tituloDocumento} />
     <meta name="twitter:description" content={descripcionCorta} />
     <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)" />
