@@ -121,26 +121,32 @@ if (form && rejilla && contador && vacio && evidencia) {
         criterios,
       ),
     );
-    const ocultas = new Set(visibles);
-    for (const tarjeta of tarjetas) tarjeta.hidden = !ocultas.has(tarjeta);
+    const conjunto = new Set(visibles);
+    for (const tarjeta of tarjetas) {
+      const ocultar = !conjunto.has(tarjeta);
+      if (tarjeta.hidden !== ocultar) tarjeta.hidden = ocultar;
+    }
 
-    const ordenadas = [...visibles].sort((a, b) => {
-      if (criterios.orden === 'titulo') {
-        return (a.dataset.titulo ?? '').localeCompare(b.dataset.titulo ?? '', 'es');
-      }
-      if (criterios.orden === 'recientes') {
-        const porAlta = (b.dataset.alta ?? '').localeCompare(a.dataset.alta ?? '');
-        if (porAlta !== 0) return porAlta;
-        const porAnio = Number(b.dataset.anio || 0) - Number(a.dataset.anio || 0);
-        if (porAnio !== 0) return porAnio;
-      }
-      if (criterios.q.trim()) {
-        const diferencia = puntos(b, criterios.q) - puntos(a, criterios.q);
-        if (diferencia !== 0) return diferencia;
-      }
-      return Number(a.dataset.orden ?? 0) - Number(b.dataset.orden ?? 0);
-    });
-    for (const tarjeta of ordenadas) rejilla.append(tarjeta);
+    const reordenar = criterios.orden !== 'relevancia' || criterios.q.trim() !== '';
+    if (reordenar) {
+      const ordenadas = [...visibles].sort((a, b) => {
+        if (criterios.orden === 'titulo') {
+          return (a.dataset.titulo ?? '').localeCompare(b.dataset.titulo ?? '', 'es');
+        }
+        if (criterios.orden === 'recientes') {
+          const porAlta = (b.dataset.alta ?? '').localeCompare(a.dataset.alta ?? '');
+          if (porAlta !== 0) return porAlta;
+          const porAnio = Number(b.dataset.anio || 0) - Number(a.dataset.anio || 0);
+          if (porAnio !== 0) return porAnio;
+        }
+        if (criterios.q.trim()) {
+          const diferencia = puntos(b, criterios.q) - puntos(a, criterios.q);
+          if (diferencia !== 0) return diferencia;
+        }
+        return Number(a.dataset.orden ?? 0) - Number(b.dataset.orden ?? 0);
+      });
+      for (const tarjeta of ordenadas) rejilla.append(tarjeta);
+    }
 
     contador.textContent =
       visibles.length === 1
